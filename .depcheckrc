@@ -1,0 +1,23 @@
+{
+  "ignores": [
+    "@astrojs/language-server",
+    "@commitlint/cli",
+    "@commitlint/config-conventional",
+    "@tailwindcss/typography",
+    "lefthook",
+    "tailwindcss", 
+    "@iconify-json/lucide",
+    "@iconify-json/simple-icons",
+    "vite",
+    "astro:content",
+    "astro:env",
+    "@astrojs/vercel",
+    "@vercel/analytics",
+    "npm-package-json-lint-config-default",
+    "vercel",
+    "@vercel/speed-insights",
+    "katex",
+    "typescript",
+    "typescript-language-server"
+  ]
+}
