@@ -75,7 +75,10 @@ export const projects: ProjectData[] = [
         blocks: [
           {
             items: [
-              { src: researchImg, alt: "Corporate Workspace Install Photo 1" },
+              {
+                src: researchImg,
+                alt: "View of modern office workspace install with varied seating arrangements including workstations and a round meeting table",
+              },
             ],
           },
         ],
@@ -107,7 +110,12 @@ export const projects: ProjectData[] = [
         title: "Install Photos",
         blocks: [
           {
-            items: [{ src: prelimFpImg, alt: "All Day Cafe Install Photo" }],
+            items: [
+              {
+                src: prelimFpImg,
+                alt: "Bright cafe setting with wooden tables, vibrant seating, and warm lighting near a window",
+              },
+            ],
           },
         ],
       },
@@ -145,7 +153,7 @@ export const projects: ProjectData[] = [
             items: [
               {
                 src: typicalsImg,
-                alt: "Research Content Gathered in Miro",
+                alt: "Miro board showing gathered research content with reference images for a virtual school design",
                 caption: "Research Content Gathered in Miro",
               },
             ],
@@ -154,7 +162,7 @@ export const projects: ProjectData[] = [
             items: [
               {
                 src: refinedImg,
-                alt: "Architecture | Floor Plate Study",
+                alt: "Architectural floor plate study with preliminary layout for different school zones",
                 caption: "Architecture | Floor Plate Study",
               },
             ],
@@ -163,7 +171,7 @@ export const projects: ProjectData[] = [
             items: [
               {
                 src: makerspaceImg,
-                alt: "Preliminary Furniture Applications",
+                alt: "3D rendering of preliminary furniture layout for a school makerspace with movable tables and stools",
                 caption: "Preliminary Furniture Applications",
               },
             ],
@@ -172,7 +180,7 @@ export const projects: ProjectData[] = [
             items: [
               {
                 src: seventhImg,
-                alt: "Refined Furniture Applications",
+                alt: "Refined 3D furniture layout showing student desks arranged in collaborative clusters",
                 caption: "Refined Furniture Applications",
               },
             ],
@@ -181,7 +189,7 @@ export const projects: ProjectData[] = [
             items: [
               {
                 src: seventhElectricalImg,
-                alt: "FF&E Feedback",
+                alt: "Markup providing feedback on furniture, fixtures, and equipment selections for the virtual school",
                 caption: "FF&E Feedback",
               },
             ],
@@ -192,7 +200,12 @@ export const projects: ProjectData[] = [
         title: "Final Product",
         blocks: [
           {
-            items: [{ src: typAElecImg, alt: "Final Product Image" }],
+            items: [
+              {
+                src: typAElecImg,
+                alt: "Final polished 3D rendering of a vibrant modern classroom setup with flexible furniture",
+              },
+            ],
           },
         ],
       },
@@ -224,7 +237,12 @@ export const projects: ProjectData[] = [
         title: "Install Drawings",
         blocks: [
           {
-            items: [{ src: elecDiagramImg, alt: "Install Drawings" }],
+            items: [
+              {
+                src: elecDiagramImg,
+                alt: "Detailed installation drawings for EdSpaces trade show booth showing partition and furniture placement",
+              },
+            ],
           },
         ],
       },
@@ -260,20 +278,26 @@ export const projects: ProjectData[] = [
           {
             title: "7th Floor",
             items: [
-              { src: typAImg, alt: "7th Floor Plan" },
-              { src: elevationsImg, alt: "7th Floor Plan 2" },
+              {
+                src: typAImg,
+                alt: "Detailed technical furniture floor plan layout for the 7th floor of a corporate office",
+              },
+              {
+                src: elevationsImg,
+                alt: "Architectural elevation drawings showing dimensions and placement for office partitions and furniture",
+              },
             ],
           },
           {
             items: [
               {
                 src: typBElecImg,
-                alt: "Typical A Electrical Specs",
+                alt: "Electrical specification drawing for Typical A workstation showing power and data distribution routing",
                 caption: "Typical A Electrical Specs",
               },
               {
                 src: elecDiagramBImg,
-                alt: "Typical A Electrical Elevation",
+                alt: "Diagram illustrating the electrical routing and connections for a multi-station office layout",
                 caption: "Typical A Electrical Elevation",
               },
             ],
@@ -282,7 +306,7 @@ export const projects: ProjectData[] = [
             items: [
               {
                 src: typBImg,
-                alt: "Typical A Furniture Specs",
+                alt: "Technical drawings detailing furniture specifications and panel elevations for a workstation typical",
                 caption: "Typical A Furniture Specs & Panel Elevations",
               },
             ],
@@ -291,12 +315,12 @@ export const projects: ProjectData[] = [
             items: [
               {
                 src: eighthFurnImg,
-                alt: "8th Floor Furniture Plan",
+                alt: "Detailed architectural blueprint of the 8th floor furniture plan, featuring rows of cubicles and private offices",
                 caption: "8th Floor Furniture Plan",
               },
               {
                 src: eighthElecImg,
-                alt: "8th Floor Electrical Plan",
+                alt: "Electrical schematic plan for the 8th floor, illustrating power distribution for the workstation layout",
                 caption: "8th Floor Electrical Plan",
               },
             ],
