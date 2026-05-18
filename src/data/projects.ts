@@ -1,0 +1,308 @@
+import type { ImageMetadata } from "astro";
+import seventhImg from "../assets/7th.jpg";
+import seventhElectricalImg from "../assets/7th_electrical.jpg";
+import eighthElecImg from "../assets/8th_elec.jpg";
+import eighthFurnImg from "../assets/8th_furn.jpg";
+import elecDiagramImg from "../assets/elec_diagram.jpg";
+import elecDiagramBImg from "../assets/elec_diagram_b.jpg";
+import elevationsImg from "../assets/elevations.jpg";
+import makerspaceImg from "../assets/makerspace.jpg";
+import prelimFpImg from "../assets/prelim_fp.jpg";
+import refinedImg from "../assets/refined.jpg";
+import researchImg from "../assets/research.jpg";
+import typAImg from "../assets/typ_a.jpg";
+import typAElecImg from "../assets/typ_a_elec.jpg";
+import typBImg from "../assets/typ_b.jpg";
+import typBElecImg from "../assets/typ_b_elec.jpg";
+import typicalsImg from "../assets/typicals.jpg";
+
+export interface VisualBlock {
+  title?: string;
+  items: {
+    src: ImageMetadata;
+    alt: string;
+    caption?: string;
+  }[];
+}
+
+export interface SectionVisuals {
+  title?: string;
+  blocks: VisualBlock[];
+}
+
+export interface ProjectData {
+  title: string;
+  externalLink?: {
+    url: string;
+    text: string;
+  };
+  details: string[];
+  conditionsOfSuccess: string[];
+  involvement: string[];
+  quote?: {
+    text: string;
+    author: string;
+  };
+  visuals: SectionVisuals[];
+}
+
+export const projects: ProjectData[] = [
+  {
+    title: "Corporate Workspace",
+    details: [
+      "2024",
+      "Furniture Budget: $350k",
+      "7,725 SQ FT",
+      "Timeline: 6 months (Concept to Install)",
+      "Software: CET Designer, PowerPoint, Miro",
+    ],
+    conditionsOfSuccess: [
+      "Create a space with a User First Mindset; maximize windows, equitable stations, sense of belonging, place, and security for members and visitors.",
+      "Integrate informal meeting and collaboration zones for small and large groups, with tech and whiteboard enabled spaces.",
+      "Progressive design showcasing mixed materials, low panel heights, and laying materials for visual interest and privacy. Most importantly, a kit of parts strategy for easy Day 2 adds and facilities management.",
+    ],
+    involvement: [
+      "Leadership: Lead designer overseeing and guiding two design interns on a 7,000 square foot workspace refresh. Led all aspects of the design process from programming and conceptual design through being onsite for installation.",
+      "Supported design interns in presentations and material selection.",
+    ],
+    quote: {
+      author: "VP of Design",
+      text: "This looks like an architecture renovation, not just furniture. The color palette is so aesthetically pleasing, and the natural light access makes it much brighter in here.",
+    },
+    visuals: [
+      {
+        title: "Install Photos",
+        blocks: [
+          {
+            items: [
+              { src: researchImg, alt: "Corporate Workspace Install Photo 1" },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    title: "All Day Cafe",
+    details: [
+      "2023",
+      "Furniture Budget: $125k",
+      "3,000 SQ FT",
+      "Timeline: 5 months (Concept to Install)",
+      "Software: CET Designer, PowerPoint, Miro",
+    ],
+    conditionsOfSuccess: [
+      "Create a space that facilitates logistics of customer visits and is suitable for hosting medium to large groups.",
+      "Create a space that serves employees both for focus and collaboration.",
+      "Provide a floor plate design that showcases visual brand language for the sales team to tell key stories about product during tours.",
+    ],
+    involvement: [
+      "Design: Interviews with employees to understand use case and existing pain points. Calculate minimum seating needs, on-site observation study of wayfinding, circulation, and utilization.",
+      "Color palette collaboration​, iterate on product mix and applications, and provide technical expertise on power accessories.",
+      "Leadership: Develop workbook standard for campus projects and presentation format for leadership review and sign-off. Lead presenter at Schematic Design, and Design Development phases.",
+      "Final review of installation drawings and BOM order.",
+    ],
+    visuals: [
+      {
+        title: "Install Photos",
+        blocks: [
+          {
+            items: [{ src: prelimFpImg, alt: "All Day Cafe Install Photo" }],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    title: "K-12 Virtual School",
+    externalLink: {
+      url: "https://vr.yulio.com/VqfwGJVtt3",
+      text: "Virtual Tour LINK",
+    },
+    details: [
+      "2023",
+      "~15,000 SQ FT",
+      "Timeline: 9 months (Concept to Publish)",
+      "Software: CET Designer, PowerPoint, Miro, Yulio",
+    ],
+    conditionsOfSuccess: [
+      "Bring to life thoughtful and creatively designed education applications in a 3D virtual school.",
+      "Showcase a blend of products designed for success in the education sector, with appropriately sized furniture for different ages ranging from K-12 grade.",
+      "Virtual school should be designed with studies on color, psychological and social needs, and education specific trends.",
+    ],
+    involvement: [
+      "Design: focus on space planning, circulation, technical specification of product.",
+      "Leadership: time management, cross-functional team coordination, research review, provide feedback to rendering partner.",
+      "Additional Credit:",
+      "Final 3D rendering and hosting by Kisp",
+      "Architecture inspired by Hamilton Elementary School (LEGAT ARCHITECTS)",
+    ],
+    visuals: [
+      {
+        title: "Process",
+        blocks: [
+          {
+            items: [
+              {
+                src: typicalsImg,
+                alt: "Research Content Gathered in Miro",
+                caption: "Research Content Gathered in Miro",
+              },
+            ],
+          },
+          {
+            items: [
+              {
+                src: refinedImg,
+                alt: "Architecture | Floor Plate Study",
+                caption: "Architecture | Floor Plate Study",
+              },
+            ],
+          },
+          {
+            items: [
+              {
+                src: makerspaceImg,
+                alt: "Preliminary Furniture Applications",
+                caption: "Preliminary Furniture Applications",
+              },
+            ],
+          },
+          {
+            items: [
+              {
+                src: seventhImg,
+                alt: "Refined Furniture Applications",
+                caption: "Refined Furniture Applications",
+              },
+            ],
+          },
+          {
+            items: [
+              {
+                src: seventhElectricalImg,
+                alt: "FF&E Feedback",
+                caption: "FF&E Feedback",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        title: "Final Product",
+        blocks: [
+          {
+            items: [{ src: typAElecImg, alt: "Final Product Image" }],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    title: "EdSpaces Booth",
+    externalLink: {
+      url: "https://www.linkedin.com/posts/thehoncompany_honcompany-edspaces-classroomfurniture-ugcPost-7258140063799066624-HTlU?utm_source=share&utm_medium=member_desktop",
+      text: "EdSpaces Video Post",
+    },
+    details: [
+      "2023",
+      "~1,500 SQ FT",
+      "Timeline: 6 months",
+      "Software: CET Designer",
+    ],
+    conditionsOfSuccess: [
+      "Create exciting, inspiring Premier sponsor booth for EdSpaces trade show.",
+      "Highlight The HON Company as a thought leader in the K-12 Education sector.",
+      "Design product applications and color palette for classroom and administrative spaces.",
+    ],
+    involvement: [
+      "Design: concept collaboration, finish application, technical specifications, renderings, install drawings.",
+      "Leadership: cross-functional team coordination, timeline management, installation coordination.",
+    ],
+    visuals: [
+      {
+        title: "Install Drawings",
+        blocks: [
+          {
+            items: [{ src: elecDiagramImg, alt: "Install Drawings" }],
+          },
+        ],
+      },
+    ],
+  },
+  {
+    title: "Financial Tech HQ",
+    details: [
+      "2016",
+      "Furniture Budget: $3M",
+      "Five Floors",
+      "101,000 SQ FT",
+      "Timeline: 18 months (Design Development to Install)",
+      "Software: AutoCAD, 2020 Worksheet, 2020 Visual Impressions, Excel",
+    ],
+    conditionsOfSuccess: [
+      "Create a winning response to open bid RFP for a Financial Tech company relocating their headquarters to Atlanta, GA.",
+      "Incorporate complex electrical requirements, custom brand color, and mixed material elements of design.",
+      "Successfully complete each phase of design on time and on budget.",
+    ],
+    involvement: [
+      "Sole furniture designer who owned the design work for an awarded large multi-floor RFP. Completed the design work for Mock-ups and full floor installation plans. Collaborated with a dealer seller and Architect firm throughout the process as a small team of 3.",
+      "Managed coordination between internal product teams, custom product team, and external parties to meet and exceed high expectations of the client.",
+    ],
+    quote: {
+      author: "Dealer",
+      text: "Harmony with HON Design – we have had too many revisions to count with this project. Her patience and understanding is appreciated more than words can ever communicate.",
+    },
+    visuals: [
+      {
+        title: "Technical Drawings",
+        blocks: [
+          {
+            title: "7th Floor",
+            items: [
+              { src: typAImg, alt: "7th Floor Plan" },
+              { src: elevationsImg, alt: "7th Floor Plan 2" },
+            ],
+          },
+          {
+            items: [
+              {
+                src: typBElecImg,
+                alt: "Typical A Electrical Specs",
+                caption: "Typical A Electrical Specs",
+              },
+              {
+                src: elecDiagramBImg,
+                alt: "Typical A Electrical Elevation",
+                caption: "Typical A Electrical Elevation",
+              },
+            ],
+          },
+          {
+            items: [
+              {
+                src: typBImg,
+                alt: "Typical A Furniture Specs",
+                caption: "Typical A Furniture Specs & Panel Elevations",
+              },
+            ],
+          },
+          {
+            items: [
+              {
+                src: eighthFurnImg,
+                alt: "8th Floor Furniture Plan",
+                caption: "8th Floor Furniture Plan",
+              },
+              {
+                src: eighthElecImg,
+                alt: "8th Floor Electrical Plan",
+                caption: "8th Floor Electrical Plan",
+              },
+            ],
+          },
+        ],
+      },
+    ],
+  },
+];
