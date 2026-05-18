@@ -39,6 +39,7 @@ export interface ProjectData {
   details: string[];
   conditionsOfSuccess: string[];
   involvement: string[];
+  credits?: string[];
   quote?: {
     text: string;
     author: string;
@@ -141,7 +142,8 @@ export const projects: ProjectData[] = [
     involvement: [
       "Design: focus on space planning, circulation, technical specification of product.",
       "Leadership: time management, cross-functional team coordination, research review, provide feedback to rendering partner.",
-      "Additional Credit:",
+    ],
+    credits: [
       "Final 3D rendering and hosting by Kisp",
       "Architecture inspired by Hamilton Elementary School (LEGAT ARCHITECTS)",
     ],
