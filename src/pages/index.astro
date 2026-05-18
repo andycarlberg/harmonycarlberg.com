@@ -1,4 +1,21 @@
 ---
+import { Image } from "astro:assets";
+import seventhImg from "../assets/7th.jpg";
+import seventhElectricalImg from "../assets/7th_electrical.jpg";
+import eighthElecImg from "../assets/8th_elec.jpg";
+import eighthFurnImg from "../assets/8th_furn.jpg";
+import elecDiagramImg from "../assets/elec_diagram.jpg";
+import elecDiagramBImg from "../assets/elec_diagram_b.jpg";
+import elevationsImg from "../assets/elevations.jpg";
+import makerspaceImg from "../assets/makerspace.jpg";
+import prelimFpImg from "../assets/prelim_fp.jpg";
+import refinedImg from "../assets/refined.jpg";
+import researchImg from "../assets/research.jpg";
+import typAImg from "../assets/typ_a.jpg";
+import typAElecImg from "../assets/typ_a_elec.jpg";
+import typBImg from "../assets/typ_b.jpg";
+import typBElecImg from "../assets/typ_b_elec.jpg";
+import typicalsImg from "../assets/typicals.jpg";
 import Layout from "../layouts/Layout.astro";
 ---
 
@@ -45,7 +62,7 @@ import Layout from "../layouts/Layout.astro";
       <div class="space-y-8">
         <p class="text-center text-sm font-medium uppercase tracking-widest text-slate-500">Install Photos</p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/e35a3953-b84b-401a-8136-b3a3d419432b/research.JPG" alt="Corporate Workspace Install Photo 1" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+            <Image src={researchImg} alt="Corporate Workspace Install Photo 1" class="w-full h-auto rounded-md shadow-sm object-cover" />
         </div>
       </div>
     </section>
@@ -77,7 +94,7 @@ import Layout from "../layouts/Layout.astro";
       <div class="space-y-8">
         <p class="text-center text-sm font-medium uppercase tracking-widest text-slate-500">Install Photos</p>
          <div class="grid grid-cols-1 gap-8">
-            <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/f4334905-e7ae-4a26-bd21-e23e5cb3ea41/prelim+fp.JPG" alt="All Day Cafe Install Photo" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+            <Image src={prelimFpImg} alt="All Day Cafe Install Photo" class="w-full h-auto rounded-md shadow-sm object-cover" />
         </div>
       </div>
     </section>
@@ -119,27 +136,27 @@ import Layout from "../layouts/Layout.astro";
 
         <div class="space-y-16">
           <figure>
-            <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/3c413bdd-42fa-457c-bdec-042ab6b77420/typicals.JPG" alt="Research Content Gathered in Miro" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+            <Image src={typicalsImg} alt="Research Content Gathered in Miro" class="w-full h-auto rounded-md shadow-sm object-cover" />
             <figcaption class="text-center mt-3 text-sm text-slate-500">Research Content Gathered in Miro</figcaption>
           </figure>
 
           <figure>
-            <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/f60aed60-2309-45a3-bec5-e9961ca14776/refined.JPG" alt="Architecture | Floor Plate Study" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+            <Image src={refinedImg} alt="Architecture | Floor Plate Study" class="w-full h-auto rounded-md shadow-sm object-cover" />
             <figcaption class="text-center mt-3 text-sm text-slate-500">Architecture | Floor Plate Study</figcaption>
           </figure>
 
           <figure>
-            <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/024e3636-5c4e-4d67-a2e2-e0cd8bf40cf0/makerspace.JPG" alt="Preliminary Furniture Applications" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+            <Image src={makerspaceImg} alt="Preliminary Furniture Applications" class="w-full h-auto rounded-md shadow-sm object-cover" />
             <figcaption class="text-center mt-3 text-sm text-slate-500">Preliminary Furniture Applications</figcaption>
           </figure>
 
            <figure>
-            <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/fca00b18-c480-491e-82f6-d27ecbe68df6/7th.JPG" alt="Refined Furniture Applications" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+            <Image src={seventhImg} alt="Refined Furniture Applications" class="w-full h-auto rounded-md shadow-sm object-cover" />
             <figcaption class="text-center mt-3 text-sm text-slate-500">Refined Furniture Applications</figcaption>
           </figure>
 
            <figure>
-            <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/4c2bc66a-61d9-4fde-a608-acf6cbd6463c/7th+electrical.JPG" alt="FF&E Feedback" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+            <Image src={seventhElectricalImg} alt="FF&E Feedback" class="w-full h-auto rounded-md shadow-sm object-cover" />
             <figcaption class="text-center mt-3 text-sm text-slate-500">FF&E Feedback</figcaption>
           </figure>
         </div>
@@ -147,7 +164,7 @@ import Layout from "../layouts/Layout.astro";
         <div class="mt-16">
           <p class="text-center text-sm font-medium uppercase tracking-widest text-slate-500 mb-8">Final Product</p>
            <div class="grid grid-cols-1 gap-8">
-                <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/f19f5c4c-84a1-4370-8a19-634bb2278b84/typ+a+elec.JPG" alt="Final Product Image" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+                <Image src={typAElecImg} alt="Final Product Image" class="w-full h-auto rounded-md shadow-sm object-cover" />
            </div>
         </div>
       </div>
@@ -188,7 +205,7 @@ import Layout from "../layouts/Layout.astro";
       <div class="space-y-8">
         <p class="text-center text-sm font-medium uppercase tracking-widest text-slate-500">Install Drawings</p>
          <div class="grid grid-cols-1 gap-8">
-            <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/d1ed838e-3f79-438b-89c8-92120835f219/elec+diagram.JPG" alt="Install Drawings" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+            <Image src={elecDiagramImg} alt="Install Drawings" class="w-full h-auto rounded-md shadow-sm object-cover" />
          </div>
       </div>
     </section>
@@ -229,19 +246,19 @@ import Layout from "../layouts/Layout.astro";
           <figure>
             <p class="text-center font-bold mb-4">7th Floor</p>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-               <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/84ab8834-bfce-4a2f-8f44-d368a9aaf892/typ+a.JPG" alt="7th Floor Plan" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
-               <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/6073b7ee-5a51-4659-880a-52dc8821914c/elevations.JPG" alt="7th Floor Plan 2" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+               <Image src={typAImg} alt="7th Floor Plan" class="w-full h-auto rounded-md shadow-sm object-cover" />
+               <Image src={elevationsImg} alt="7th Floor Plan 2" class="w-full h-auto rounded-md shadow-sm object-cover" />
             </div>
           </figure>
 
           <figure>
              <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                <div class="space-y-2">
-                 <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/b07350df-b523-4958-8f00-cba29470dfd2/typ+b+elec.JPG" alt="Typical A Electrical Specs" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+                 <Image src={typBElecImg} alt="Typical A Electrical Specs" class="w-full h-auto rounded-md shadow-sm object-cover" />
                  <figcaption class="text-center text-sm text-slate-500">Typical A Electrical Specs</figcaption>
                </div>
                <div class="space-y-2">
-                 <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/45a66ff3-46b4-430d-9111-7d6de10afbef/elec+diagram+b.JPG" alt="Typical A Electrical Elevation" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+                 <Image src={elecDiagramBImg} alt="Typical A Electrical Elevation" class="w-full h-auto rounded-md shadow-sm object-cover" />
                  <figcaption class="text-center text-sm text-slate-500">Typical A Electrical Elevation</figcaption>
                </div>
              </div>
@@ -250,7 +267,7 @@ import Layout from "../layouts/Layout.astro";
           <figure>
              <div class="grid grid-cols-1 gap-8">
                <div class="space-y-2">
-                 <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/001cc42a-9226-45bd-aee6-f9171855ac63/typ+b.JPG" alt="Typical A Furniture Specs" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+                 <Image src={typBImg} alt="Typical A Furniture Specs" class="w-full h-auto rounded-md shadow-sm object-cover" />
                  <figcaption class="text-center text-sm text-slate-500">Typical A Furniture Specs & Panel Elevations</figcaption>
                </div>
              </div>
@@ -259,11 +276,11 @@ import Layout from "../layouts/Layout.astro";
           <figure>
              <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                <div class="space-y-2">
-                 <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/1ef5056f-c391-4df4-88a1-d588e71ac461/8th+furn.JPG" alt="8th Floor Furniture Plan" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+                 <Image src={eighthFurnImg} alt="8th Floor Furniture Plan" class="w-full h-auto rounded-md shadow-sm object-cover" />
                  <figcaption class="text-center text-sm text-slate-500">8th Floor Furniture Plan</figcaption>
                </div>
                <div class="space-y-2">
-                 <img src="https://images.squarespace-cdn.com/content/v1/679bb222ab6b4c2cf45ad630/2924d99d-4d96-408e-9659-29c64cdf02fa/8th+elec.JPG" alt="8th Floor Electrical Plan" class="w-full h-auto rounded-md shadow-sm object-cover" loading="lazy" />
+                 <Image src={eighthElecImg} alt="8th Floor Electrical Plan" class="w-full h-auto rounded-md shadow-sm object-cover" />
                  <figcaption class="text-center text-sm text-slate-500">8th Floor Electrical Plan</figcaption>
                </div>
              </div>
