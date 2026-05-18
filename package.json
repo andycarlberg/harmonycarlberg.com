@@ -2,7 +2,7 @@
   "name": "harmonycarlberg.com",
   "author": "Harmony Carlberg <harmonycarlberg@gmail.com> (https://www.harmonycarlberg.com/)",
   "description": "The professional portfolio and technical blog of Digital Strategist Harmony Carlberg, built with Astro and hosted on Vercel.",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -37,7 +37,6 @@
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.4",
-    "@astrojs/rss": "^4.0.18",
     "@astrojs/sitemap": "^3.7.2",
     "@astrojs/vercel": "^10.0.7",
     "@iconify-json/lucide": "^1.2.105",
@@ -47,9 +46,6 @@
     "@vercel/speed-insights": "^2.0.0",
     "astro": "^6.3.3",
     "astro-icon": "^1.1.5",
-    "focus-trap": "^8.2.0",
-    "reading-time": "^1.5.0",
-    "schema-dts": "^2.0.0",
     "sharp": "^0.34.5",
     "tailwindcss": "^4.3.0"
   },
