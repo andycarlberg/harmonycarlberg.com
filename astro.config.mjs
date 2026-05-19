@@ -30,6 +30,7 @@ export default defineConfig({
         lucide: [
           "activity",
           "arrow-left",
+          "external-link",
           "arrow-right",
           "award",
           "box",
