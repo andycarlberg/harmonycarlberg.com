@@ -1,0 +1,169 @@
+---
+import { Icon } from "astro-icon/components";
+import { Image } from "astro:assets";
+
+// High-res project assets
+import vrPreviewImg from "../../assets/projects/k12-virtual-school/vr-preview.jpg";
+
+const project = {
+  title: "K-12 Virtual School",
+  year: "2023",
+  sqft: "~15,000",
+  timeline: "9 months (Concept to Publish)",
+  software: "CET Designer, PowerPoint, Miro, Yulio",
+  tourUrl: "https://vr.yulio.com/VqfwGJVtt3",
+  involvement: {
+    design:
+      "Focus on space planning, circulation, and the technical specification of product applications across various grade levels.",
+    leadership:
+      "Orchestrated time management, cross-functional team coordination, and research review. Provided critical strategic feedback to rendering partners throughout the development cycle.",
+  },
+  credits: [
+    { label: "Final 3D Rendering & Hosting", value: "Kisp Architecture" },
+    {
+      label: "Architectural Inspiration",
+      value: "Hamilton Elementary School (LEGAT ARCHITECTS)",
+    },
+  ],
+};
+---
+
+<div class="animate-fade-in">
+  <!-- Interactive Hero -->
+  <section class="relative h-[60vh] md:h-[85vh] w-full overflow-hidden mb-section-gap bg-charcoal-deep">
+    <Image 
+      src={vrPreviewImg} 
+      alt="K-12 Virtual School Preview" 
+      class="w-full h-full object-cover opacity-60 grayscale-[30%] hover:grayscale-0 transition-all duration-1000"
+      widths={[800, 1600, 2400]}
+      sizes="100vw"
+      loading="eager"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-charcoal-deep via-transparent to-transparent"></div>
+    <div class="absolute inset-0 flex flex-col items-center justify-center text-center px-margin-page">
+      <span class="label-caps text-white/70 mb-6 tracking-[0.4em]">Virtual Experience / {project.year}</span>
+      <h1 class="font-display text-4xl md:text-6xl lg:text-[9rem] leading-[0.9] uppercase tracking-tighter text-white mb-12 break-words">
+        {project.title}
+      </h1>
+      <a 
+        href={project.tourUrl} 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-4 bg-white text-primary px-12 py-6 label-caps hover:bg-taupe-accent hover:text-white transition-all group active:scale-95"
+      >
+        Launch 360° Tour 
+        <Icon name="lucide:external-link" class="w-4.5 h-4.5 group-hover:translate-x-1 transition-transform" />
+      </a>
+    </div>
+  </section>
+
+  <!-- Strategic Vision & Technical Vitals -->
+  <section class="container-page mb-section-gap">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-grid">
+      <div class="lg:col-span-7">
+        <h2 class="label-caps text-taupe-accent mb-8">Conditions of Success</h2>
+        <div class="space-y-12">
+          <p class="font-display text-4xl md:text-5xl text-primary leading-tight">
+            Bringing to life <span class="italic text-taupe-accent">thoughtful and creatively designed</span> education applications within a high-fidelity 3D virtual environment.
+          </p>
+          <div class="font-sans text-lg text-on-surface-variant max-w-2xl space-y-6">
+            <p>
+              The project showcased a blend of products designed for success in the education sector, featuring appropriately sized furniture for age groups ranging from K-12.
+            </p>
+            <p>
+              Every element of the virtual school was informed by rigorous <span class="font-bold text-primary italic">studies on color psychology</span>, social needs, and emerging trends in the education sector to ensure an authentic and effective learning environment.
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lg:col-span-4 lg:col-start-9">
+        <div class="bg-surface-variant p-10 border border-outline/30">
+          <h3 class="label-caps text-primary mb-10 border-b border-outline pb-4">Technical Vitals</h3>
+          <dl class="space-y-8">
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Scale</dt>
+              <dd class="font-display text-3xl text-primary">{project.sqft} SQ FT</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Timeline</dt>
+              <dd class="font-sans text-base text-on-surface-variant">{project.timeline}</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Design Stack</dt>
+              <dd class="font-sans text-base text-on-surface-variant">{project.software}</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Virtual Tour Callout -->
+  <section class="bg-surface-variant py-section-gap mb-section-gap">
+    <div class="container-page text-center">
+      <div class="max-w-3xl mx-auto border-y border-outline/30 py-16">
+        <h2 class="label-caps text-taupe-accent mb-6">Interactive Showcase</h2>
+        <h3 class="font-display text-3xl md:text-5xl text-primary mb-10 uppercase leading-none italic break-words">Experience the full school in VR</h3>
+        <p class="font-sans text-xl text-on-surface-variant mb-12 leading-relaxed">
+          Navigate through classrooms, administrative spaces, and collaborative hubs to see how furniture applications scale across different educational requirements.
+        </p>
+        <a 
+          href={project.tourUrl} 
+          target="_blank" 
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 label-caps text-primary border-b-2 border-primary pb-1 hover:text-taupe-accent hover:border-taupe-accent transition-all"
+        >
+          Open VR Portal <Icon name="lucide:arrow-right" class="w-4 h-4" />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Direct Involvement & Credits -->
+  <section class="container-page mb-section-gap">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-grid items-start">
+      <div class="lg:col-span-6 space-y-12">
+        <div>
+          <h2 class="label-caps text-taupe-accent mb-6">Direct Involvement</h2>
+          <h3 class="font-display text-4xl text-primary mb-6 uppercase">Design & Strategy</h3>
+          <p class="font-sans text-lg text-on-surface-variant leading-relaxed">
+            {project.involvement.design}
+          </p>
+        </div>
+        <div>
+          <h3 class="font-display text-4xl text-primary mb-6 uppercase">Leadership</h3>
+          <p class="font-sans text-lg text-on-surface-variant leading-relaxed">
+            {project.involvement.leadership}
+          </p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4 lg:col-start-8 bg-primary p-12 text-white shadow-2xl mt-12 lg:mt-0">
+        <h2 class="label-caps text-white/50 mb-8 border-b border-white/20 pb-4">Additional Credit</h2>
+        <ul class="space-y-10">
+          {project.credits.map(credit => (
+            <li>
+              <p class="label-caps text-white/40 text-[9px] mb-2">{credit.label}</p>
+              <p class="font-display text-2xl leading-tight">{credit.value}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+</div>
+
+<style>
+  section {
+    opacity: 0;
+    animation: fade-in 1s ease-out forwards;
+  }
+  
+  section:nth-child(1) { animation-delay: 0.1s; }
+  section:nth-child(2) { animation-delay: 0.3s; }
+  section:nth-child(3) { animation-delay: 0.5s; }
+  section:nth-child(4) { animation-delay: 0.7s; }
+</style>

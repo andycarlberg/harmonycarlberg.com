@@ -1,0 +1,23 @@
+---
+import Layout from "../layouts/Layout.astro";
+
+const title = "404: Page Not Found - Harmony Carlberg";
+---
+
+<Layout title={title}>
+  <main class="pt-32 pb-section-gap min-h-[70vh] flex items-center justify-center" id="main-content">
+    <div class="px-margin-page max-w-[1440px] mx-auto text-center">
+      <span class="label-caps text-taupe-accent mb-6 block">Error 404</span>
+      <h1 class="font-display text-[3.5rem] md:text-8xl text-primary mb-stack-md uppercase tracking-tight">Lost in Space</h1>
+      <p class="font-sans text-xl text-on-surface-variant max-w-xl mx-auto mb-element-gap italic">
+        The architectural detail you are looking for has either moved or doesn't exist in this current iteration.
+      </p>
+      <a 
+        href="/portfolio" 
+        class="label-caps bg-primary text-surface px-10 py-4 hover:bg-secondary transition-colors inline-block"
+      >
+        Back to Project Work
+      </a>
+    </div>
+  </main>
+</Layout>

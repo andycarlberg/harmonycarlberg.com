@@ -1,0 +1,207 @@
+---
+import { Image } from "astro:assets";
+import floorplan from "../../assets/projects/financial-tech-hq/floorplan.jpg";
+import mockupB1 from "../../assets/projects/financial-tech-hq/mockup-b1.jpg";
+// Project assets
+import renderA1 from "../../assets/projects/financial-tech-hq/render-a1.jpg";
+import renderA2 from "../../assets/projects/financial-tech-hq/render-a2.jpg";
+import renderC1 from "../../assets/projects/financial-tech-hq/render-c1.jpg";
+import renderC2 from "../../assets/projects/financial-tech-hq/render-c2.jpg";
+
+const project = {
+  title: "Financial Tech HQ",
+  year: "2016",
+  budget: "$3M",
+  sqft: "101,000 (Five Floors)",
+  timeline: "18 Months (Design Development to Install)",
+  software: "AutoCAD, 2020 Worksheet, 2020 Visual Impressions, Excel",
+  challenge:
+    "Secure a winning response for an open bid RFP for a prominent Financial Tech firm relocating its headquarters to Atlanta, GA. The project required navigating complex electrical requirements and integrating custom brand elements into a large-scale environment.",
+  strategy:
+    "As the sole furniture designer for this 101,000 SQ FT workspace, the approach emphasized precision in design development, managing custom material applications, and ensuring technical compliance across all phases.",
+  results:
+    "Successfully delivered comprehensive mock-ups and full-floor installation plans on schedule and within a $3M budget. Orchestrated complex coordination between internal product teams and external architectural partners to exceed high expectations.",
+  quote:
+    "Harmony with HON Design – we have had too many revisions to count with this project. Her patience and understanding is appreciated more than words can ever communicate.",
+  quoteAuthor: "Project Dealer",
+  conditions: [
+    "Winning response to open bid RFP for a Financial Tech headquarters in Atlanta.",
+    "Incorporate complex electrical, custom brand color, and mixed material design.",
+    "Complete each phase on time and on budget.",
+  ],
+  involvement: [
+    {
+      role: "Sole Designer",
+      details:
+        "Owned the design work for an awarded large multi-floor RFP, including full floor installation plans.",
+    },
+    {
+      role: "Lead Coordinator",
+      details:
+        "Managed coordination between internal product teams, custom product teams, and external parties.",
+    },
+  ],
+};
+---
+
+<div class="animate-fade-in">
+  <!-- Hero Section -->
+  <section class="relative h-[60vh] md:h-[85vh] w-full overflow-hidden mb-section-gap">
+    <Image 
+      src={renderA1} 
+      alt="Financial Tech HQ Main Render" 
+      class="w-full h-full object-cover grayscale-[30%] hover:grayscale-0 transition-all duration-1000"
+      widths={[800, 1600, 2400]}
+      sizes="100vw"
+      loading="eager"
+    />
+    <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+    <div class="absolute bottom-margin-page left-margin-page">
+      <span class="label-caps text-white/80 mb-4 block">Corporate / {project.year}</span>
+      <h1 class="font-display text-4xl md:text-6xl lg:text-[10rem] leading-[0.9] uppercase tracking-tighter text-white break-words">
+        {project.title}
+      </h1>
+    </div>
+  </section>
+
+  <!-- Technical Vitals & Conditions -->
+  <section class="container-page mb-section-gap">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-grid">
+      <div class="lg:col-span-8">
+        <h2 class="label-caps text-taupe-accent mb-12">Narrative Core</h2>
+        <div class="space-y-16">
+          <div>
+            <h3 class="font-display text-3xl md:text-4xl text-primary uppercase mb-6 break-words">The Challenge</h3>
+            <p class="font-sans text-lg md:text-xl text-on-surface-variant leading-relaxed max-w-3xl italic">
+              {project.challenge}
+            </p>
+          </div>
+          <div>
+            <h3 class="font-display text-4xl text-primary uppercase mb-6">Strategy & Scope</h3>
+            <p class="font-sans text-lg text-on-surface-variant leading-relaxed max-w-3xl">
+              {project.strategy}
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4">
+        <div class="bg-surface-variant p-10 border border-outline/30 sticky top-32">
+          <h3 class="label-caps text-primary mb-10 border-b border-outline pb-4">Technical Vitals</h3>
+          <dl class="space-y-8">
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Scale</dt>
+              <dd class="font-display text-2xl text-primary">{project.sqft}</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Budget</dt>
+              <dd class="font-display text-2xl text-primary">{project.budget}</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Timeline</dt>
+              <dd class="font-sans text-base text-primary">{project.timeline}</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Stack</dt>
+              <dd class="font-sans text-sm text-on-surface-variant">{project.software}</dd>
+            </div>
+          </dl>
+          
+          <div class="mt-12 pt-8 border-t border-outline/30">
+            <h4 class="label-caps text-primary mb-6">Conditions of Success</h4>
+            <ul class="space-y-4">
+              {project.conditions.map((item) => (
+                <li class="flex gap-3 items-start">
+                  <span class="w-1.5 h-1.5 bg-taupe-accent mt-1.5 flex-shrink-0"></span>
+                  <p class="font-sans text-sm text-on-surface-variant">{item}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section: Renders -->
+  <section class="container-page mb-section-gap">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-grid">
+      <div class="space-y-gutter-grid">
+        <div class="relative overflow-hidden border border-outline/10">
+          <Image src={renderA2} alt="Typ A Render" class="w-full h-auto hover:scale-105 transition-transform duration-700" />
+        </div>
+        <div class="relative overflow-hidden border border-outline/10">
+          <Image src={renderC1} alt="Stationers Render 1" class="w-full h-auto hover:scale-105 transition-transform duration-700" />
+        </div>
+      </div>
+      <div class="space-y-gutter-grid pt-24">
+        <div class="relative overflow-hidden border border-outline/10">
+          <Image src={mockupB1} alt="Typ B Mockup" class="w-full h-auto hover:scale-105 transition-transform duration-700" />
+        </div>
+        <div class="relative overflow-hidden border border-outline/10">
+          <Image src={renderC2} alt="Stationers Render 2" class="w-full h-auto hover:scale-105 transition-transform duration-700" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Involvement & Floorplan -->
+  <section class="bg-surface-variant py-section-gap mb-section-gap">
+    <div class="container-page">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-grid items-center">
+        <div class="lg:col-span-5 lg:order-2">
+          <h2 class="label-caps text-taupe-accent mb-8">Execution Detail</h2>
+          <div class="space-y-12">
+            {project.involvement.map((item) => (
+              <div>
+                <h3 class="font-display text-3xl text-primary mb-4 uppercase">{item.role}</h3>
+                <p class="font-sans text-lg text-on-surface-variant">{item.details}</p>
+              </div>
+            ))}
+            <div class="pt-8 border-t border-outline/30">
+               <h3 class="font-display text-3xl text-primary mb-4 uppercase">Narrative Results</h3>
+               <p class="font-sans text-lg text-on-surface-variant">{project.results}</p>
+            </div>
+          </div>
+        </div>
+        <div class="lg:col-span-7 lg:order-1">
+          <div class="bg-white p-8 shadow-2xl border border-outline/10">
+             <Image src={floorplan} alt="Technical Floorplan Layout" class="w-full h-auto mix-blend-multiply opacity-80" />
+             <p class="label-caps text-taupe-text mt-6 opacity-60">7th Floor - Detailed Furniture Distribution</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Section -->
+  <section class="container-page pb-section-gap">
+    <div class="max-w-4xl mx-auto text-center">
+      <blockquote class="relative">
+        <span class="absolute -top-12 -left-8 text-taupe-accent/20 text-9xl font-display">“</span>
+        <p class="font-display text-2xl md:text-5xl text-primary italic leading-tight mb-10 relative z-10">
+          {project.quote}
+        </p>
+        <footer class="label-caps text-taupe-text tracking-[0.3em]">— {project.quoteAuthor}</footer>
+      </blockquote>
+    </div>
+  </section>
+</div>
+
+<style>
+  section {
+    opacity: 0;
+    animation: fade-in 1s ease-out forwards;
+  }
+  
+  section:nth-child(1) { animation-delay: 0.1s; }
+  section:nth-child(2) { animation-delay: 0.3s; }
+  section:nth-child(3) { animation-delay: 0.5s; }
+  section:nth-child(4) { animation-delay: 0.7s; }
+  section:nth-child(5) { animation-delay: 0.9s; }
+
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>

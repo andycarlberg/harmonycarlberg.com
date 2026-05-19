@@ -1,0 +1,87 @@
+---
+import cafeImage from "../../assets/projects/all-day-cafe.jpg";
+// Assets
+import corporateImage from "../../assets/projects/corporate-workspace.png";
+import edspacesImage from "../../assets/projects/edspaces-booth/birds-eye.jpg";
+import financialImage from "../../assets/projects/financial-tech-hq/render-a1.jpg";
+import k12Image from "../../assets/projects/k12-virtual-school.jpg";
+import ProjectCard from "../../components/ProjectCard.astro";
+import Layout from "../../layouts/Layout.astro";
+
+const title = "Portfolio - Harmony Carlberg";
+const description =
+  "Strategic commercial design work reflecting lead roles in designing, estimating, and detailing high-performance environments.";
+
+const projects = [
+  {
+    title: "Corporate Workspace",
+    category: "Corporate Workspace",
+    image: corporateImage,
+    link: "/portfolio/corporate-workspace",
+    year: "2024",
+    description:
+      "7,725 sq. ft. office redesign emphasizing a user-first mindset and equitable collaboration.",
+  },
+  {
+    title: "K-12 Virtual School",
+    category: "Education",
+    image: k12Image,
+    link: "/portfolio/k12-virtual-school",
+    year: "2023",
+    description:
+      "3D virtual environment design integrating color psychology and age-appropriate ergonomics.",
+  },
+  {
+    title: "EdSpaces Booth",
+    category: "Trade Show",
+    image: edspacesImage,
+    link: "/portfolio/edspaces-booth",
+    year: "2023",
+    description:
+      "Premier sponsor booth for the EdSpaces trade show, highlighting The HON Company as a thought leader in K-12 education.",
+  },
+  {
+    title: "All Day Cafe",
+    category: "Hospitality",
+    image: cafeImage,
+    link: "/portfolio/all-day-cafe",
+    year: "2023",
+    description:
+      "3,000 sq. ft. hospitality concept optimized for customer flow and spatial functionality.",
+  },
+  {
+    title: "Financial Tech HQ",
+    category: "Corporate",
+    image: financialImage,
+    link: "/portfolio/financial-tech-hq",
+    year: "2016",
+    description:
+      "101,000 sq. ft. headquarters relocation involving complex electrical requirements and custom brand integration.",
+  },
+].sort((a, b) => Number.parseInt(b.year, 10) - Number.parseInt(a.year, 10));
+---
+
+<Layout title={title} description={description}>
+  <main class="pt-[120px] pb-section-gap min-h-screen" id="main-content">
+    <!-- Centered Header Section -->
+    <header class="px-margin-page max-w-[1440px] mx-auto mb-section-gap">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-grid pt-12 md:pt-24">
+        <div class="md:col-span-8 md:col-start-3 text-center">
+          <h1 class="font-display text-[3.5rem] md:text-8xl text-primary mb-stack-md uppercase tracking-tight">Project Work</h1>
+          <p class="font-sans text-xl text-on-surface-variant max-w-2xl mx-auto">
+            The design work presented below reflects projects where I have played a key role in designing, estimating, detailing, and collaborating with other designers both internally and externally.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Gallery Grid -->
+    <div class="px-margin-page max-w-[1440px] mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-grid">
+        {projects.map((project) => (
+          <ProjectCard {...project} />
+        ))}
+      </div>
+    </div>
+  </main>
+</Layout>

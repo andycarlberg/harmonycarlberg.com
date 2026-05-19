@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Harmony Carlberg - Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&amp;family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#6c5e06",
+                        "on-secondary-container": "#73640e",
+                        "secondary-container": "#f7e382",
+                        "surface-container": "#f1edec",
+                        "primary-fixed-dim": "#c8c6c4",
+                        "inverse-surface": "#313030",
+                        "surface-container-lowest": "#ffffff",
+                        "muted-sage": "#7A8478",
+                        "inverse-on-surface": "#f4f0ef",
+                        "surface-variant": "#e5e2e1",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#2e2b2b",
+                        "primary": "#171817",
+                        "surface-bright": "#fdf8f7",
+                        "on-secondary-fixed": "#211b00",
+                        "surface-dim": "#ddd9d8",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#dac769",
+                        "surface-container-low": "#f7f3f2",
+                        "on-primary-fixed": "#1b1c1b",
+                        "inverse-primary": "#c8c6c4",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#c5c7c2",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#979291",
+                        "on-primary-container": "#949391",
+                        "surface-tint": "#5f5e5d",
+                        "surface-container-high": "#ebe7e6",
+                        "tertiary": "#191717",
+                        "on-background": "#1c1b1b",
+                        "surface": "#fdf8f7",
+                        "on-surface": "#1c1b1b",
+                        "on-error": "#ffffff",
+                        "warm-grey": "#F4F1EE",
+                        "on-primary-fixed-variant": "#474745",
+                        "primary-fixed": "#e4e2e0",
+                        "taupe-accent": "#A39382",
+                        "secondary-fixed": "#f7e382",
+                        "background": "#fdf8f7",
+                        "on-secondary-fixed-variant": "#524700",
+                        "on-tertiary-fixed-variant": "#494646",
+                        "on-surface-variant": "#454844",
+                        "primary-container": "#2c2c2b",
+                        "charcoal-deep": "#1A1A19",
+                        "surface-container-highest": "#e5e2e1",
+                        "tertiary-fixed": "#e8e1e0",
+                        "on-tertiary-fixed": "#1e1b1b",
+                        "outline": "#757873",
+                        "tertiary-fixed-dim": "#cbc5c5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter-grid": "2rem",
+                        "stack-sm": "0.5rem",
+                        "section-gap": "8rem",
+                        "stack-md": "1rem",
+                        "element-gap": "1.5rem",
+                        "margin-page": "5vw"
+                    },
+                    "fontFamily": {
+                        "nav-link": ["Hanken Grotesk"],
+                        "display-lg": ["Bodoni Moda"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "headline-md": ["Bodoni Moda"],
+                        "headline-lg-mobile": ["Bodoni Moda"],
+                        "headline-lg": ["Bodoni Moda"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "nav-link": ["14px", { "lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "1.2", "letterSpacing": "0.15em", "fontWeight": "700" }],
+                        "headline-md": ["28px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "headline-lg": ["40px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.7", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .text-outline {
+            color: transparent;
+            -webkit-text-stroke: 1px currentColor;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-taupe-accent/30 selection:text-charcoal-deep">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-taupe-accent/20 transition-all duration-300" id="main-nav">
+<div class="flex justify-between items-center w-full px-margin-page py-6 max-w-[1440px] mx-auto">
+<a class="font-display-lg text-headline-md tracking-tighter text-primary hover:opacity-70 transition-opacity" href="#">
+                HARMONY CARLBERG
+            </a>
+<div class="hidden md:flex items-center space-x-element-gap">
+<a class="font-nav-link text-nav-link text-primary border-b border-primary pb-1" href="#">Portfolio</a>
+<a class="font-nav-link text-nav-link text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Process</a>
+<a class="font-nav-link text-nav-link text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">About</a>
+<a class="font-nav-link text-nav-link text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Contact</a>
+<a class="font-label-caps text-label-caps uppercase tracking-widest bg-charcoal-deep text-on-primary px-8 py-4 hover:bg-taupe-accent transition-colors duration-300 ml-element-gap" href="#">
+                    Inquire
+                </a>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-[120px] pb-section-gap min-h-screen">
+<!-- Header Section -->
+<header class="px-margin-page max-w-[1440px] mx-auto mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-grid pt-12 md:pt-24">
+<div class="md:col-span-8 md:col-start-3 text-center">
+<h1 class="font-display-lg text-display-lg text-charcoal-deep mb-stack-md uppercase tracking-tight">Project Work</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                        The design work presented below reflects projects where I have played a key role in designing, estimating, detailing, and collaborating with other designers both internally and externally. While the execution of these designs involved contributions from multiple individuals, I've led the phantom of providing strategic direction and management throughout the process.
+                    </p>
+</div>
+</div>
+<!-- Category Filter -->
+<div class="flex flex-wrap justify-center gap-element-gap mt-section-gap pb-4 border-b border-taupe-accent/20">
+<button class="font-label-caps text-label-caps text-charcoal-deep border-b-2 border-charcoal-deep pb-2 uppercase tracking-widest">Corporate Workspace</button>
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-taupe-accent transition-colors pb-2 uppercase tracking-widest">All Day Cafe</button>
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-taupe-accent transition-colors pb-2 uppercase tracking-widest">K-12 Virtual School</button>
+<button class="font-label-caps text-label-caps text-on-surface-variant hover:text-taupe-accent transition-colors pb-2 uppercase tracking-widest">Financial Tech HQ</button>
+</div>
+</header>
+<!-- Feature Project: Corporate Workspace -->
+<section class="px-margin-page max-w-[1440px] mx-auto mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-grid items-start">
+<!-- Project Info Sidebar -->
+<div class="md:col-span-4 sticky top-[140px]">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-charcoal-deep mb-stack-md uppercase">Corporate Workspace</h2>
+<dl class="grid grid-cols-2 gap-y-stack-sm gap-x-4 mb-stack-md border-t border-b border-taupe-accent/20 py-6">
+<dt class="font-label-caps text-label-caps text-taupe-accent uppercase">Role</dt>
+<dd class="font-body-md text-body-md text-charcoal-deep">Lead Designer</dd>
+<dt class="font-label-caps text-label-caps text-taupe-accent uppercase">Budget</dt>
+<dd class="font-body-md text-body-md text-charcoal-deep">$450k</dd>
+<dt class="font-label-caps text-label-caps text-taupe-accent uppercase">Sq Ft</dt>
+<dd class="font-body-md text-body-md text-charcoal-deep">12,500</dd>
+<dt class="font-label-caps text-label-caps text-taupe-accent uppercase">Timeline</dt>
+<dd class="font-body-md text-body-md text-charcoal-deep">8 Months</dd>
+<dt class="font-label-caps text-label-caps text-taupe-accent uppercase">Software</dt>
+<dd class="font-body-md text-body-md text-charcoal-deep">CET Designer, AutoCAD</dd>
+</dl>
+<div class="space-y-stack-md">
+<div>
+<h3 class="font-label-caps text-label-caps text-charcoal-deep uppercase mb-2">Conditions of Success</h3>
+<ul class="font-body-md text-body-md text-on-surface-variant list-disc pl-5 space-y-2">
+<li>Create a space with a 'Less Private, More Open' approach.</li>
+<li>Promote adaptable, agile spaces while maintaining focus.</li>
+<li>Integrate informal meeting areas throughout.</li>
+<li>Progressive design showcasing natural materials.</li>
+</ul>
+</div>
+<div>
+<h3 class="font-label-caps text-label-caps text-charcoal-deep uppercase mb-2">Involvement</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                Leadership: Lead designers reviewing and guiding junior designers on a 15,000 square foot workspace refresh. Led all aspects of the design process from programming and conceptual design through being on-site for installation. Supported design interns in presentations and material selection.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Project Visuals -->
+<div class="md:col-span-8 space-y-section-gap">
+<!-- Process/Typicals Area -->
+<div class="bg-warm-grey p-element-gap md:p-gutter-grid rounded-sm border border-taupe-accent/10">
+<div class="flex items-center justify-between mb-stack-md">
+<h4 class="font-headline-md text-headline-md text-charcoal-deep">Process &amp; Typicals</h4>
+<span class="font-label-caps text-label-caps text-taupe-accent uppercase">Phase 01</span>
+</div>
+<img alt="Architectural typicals and process planning drawings for corporate workspace, showing various desk configurations and space planning iterations." class="w-full h-auto mix-blend-multiply border border-taupe-accent/20" src="https://lh3.googleusercontent.com/aida/ADBb0uhkdDPfuY2xJtG_BBh9c9YZnkdoEwW-Yz4Q3ZRei5Bdosgb29l2UEX4mwPu-F601dxCpK9uvHFOS_z2sRdhElGBmr_DzUqIhBCid4PYh_zGdZYxHALhV4o27p7VnHHjYp0S3NY_ExKBqhO7kpMmk2Bszj_mlkeLu0__A9Gpx__OYiul2TX5aGdrcGAip3xhISyXikXrj354-pqvwi_RSn75L7A2jM7x6AAzPKNb3bGLlKk5PDGGpoGZvBM"/>
+</div>
+<!-- Quote Block -->
+<blockquote class="border-l-4 border-taupe-accent pl-element-gap py-4 my-section-gap">
+<p class="font-headline-md text-headline-md text-charcoal-deep italic mb-stack-sm">
+                            "Quote from VP of Design - 'This feels like an architecture innovation, not just furniture. The color palette is so aesthetically pleasing, and the natural light access makes it much brighter in here.'"
+                        </p>
+</blockquote>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full px-margin-page py-section-gap grid grid-cols-1 md:grid-cols-4 gap-gutter-grid bg-surface-container-high border-t border-taupe-accent/10">
+<div class="md:col-span-1">
+<a class="font-display-lg text-headline-md text-primary block mb-stack-sm" href="#">
+                HARMONY CARLBERG
+            </a>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                © 2024 Harmony Carlberg. All Rights Reserved.
+            </p>
+</div>
+<div class="md:col-span-3 flex flex-col md:flex-row md:justify-end gap-element-gap md:gap-gutter-grid">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-taupe-accent transition-colors" href="#">LinkedIn</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-taupe-accent transition-colors" href="#">Instagram</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-taupe-accent transition-colors" href="#">Terms</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-taupe-accent transition-colors" href="#">Privacy</a>
+</div>
+</footer>
+<script>
+        // Simple nav background transition on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('main-nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('bg-surface/95', 'shadow-sm');
+                nav.classList.remove('bg-surface/90');
+            } else {
+                nav.classList.remove('bg-surface/95', 'shadow-sm');
+                nav.classList.add('bg-surface/90');
+            }
+        });
+    </script>
+</body></html>

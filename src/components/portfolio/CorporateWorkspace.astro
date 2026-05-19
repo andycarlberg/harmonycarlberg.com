@@ -1,0 +1,175 @@
+---
+import { Image } from "astro:assets";
+import distributionImg from "../../assets/projects/corporate-workspace/distribution.jpg";
+import paletteImg from "../../assets/projects/corporate-workspace/palette.jpg";
+import presentationImg from "../../assets/projects/corporate-workspace/presentation.jpg";
+// High-res project assets
+import renderingImg from "../../assets/projects/corporate-workspace/rendering.png";
+
+const project = {
+  title: "Corporate Workspace",
+  year: "2024",
+  budget: "$350k",
+  sqft: "7,725",
+  timeline: "6 months (Concept to Install)",
+  software: "CET Designer, PowerPoint, Miro",
+  leadership:
+    "Lead designer overseeing and guiding two design interns on a 7,000 square foot workspace refresh. Led all aspects of the design process from programming and conceptual design through being onsite for installation. Supported design interns in presentations and material selection.",
+  quote:
+    "This looks like an architecture renovation, not just furniture. The color palette is so aesthetically pleasing, and the natural light access makes it much brighter in here.",
+  quoteAuthor: "VP of Design",
+};
+---
+
+<div class="animate-fade-in">
+  <!-- Immersive Hero -->
+  <section class="relative h-[60vh] md:h-[90vh] w-full overflow-hidden mb-section-gap">
+    <Image 
+      src={renderingImg} 
+      alt="Corporate Workspace Rendering" 
+      class="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-1000"
+      widths={[800, 1600, 2400]}
+      sizes="100vw"
+      loading="eager"
+    />
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/40"></div>
+    <div class="absolute bottom-margin-page left-margin-page text-white">
+      <span class="label-caps opacity-80 mb-4 block">Corporate / {project.year}</span>
+      <h1 class="font-display text-4xl md:text-6xl lg:text-[10rem] leading-[0.9] uppercase tracking-tighter text-white break-words">
+        {project.title}
+      </h1>
+    </div>
+  </section>
+
+  <!-- Introduction & Technical Vitals -->
+  <section class="container-page mb-section-gap">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-grid">
+      <div class="lg:col-span-7">
+        <h2 class="label-caps text-taupe-accent mb-8">Conditions of Success</h2>
+        <div class="space-y-12">
+          <p class="font-display text-4xl md:text-5xl text-primary leading-tight">
+            Creating a space with a <span class="italic">User First Mindset</span>; maximizing windows, equitable stations, and a sense of belonging for members and visitors.
+          </p>
+          <div class="font-sans text-lg text-on-surface-variant max-w-2xl space-y-6">
+            <p>
+              The strategy focused on integrating informal meeting and collaboration zones for small and large groups, with tech and whiteboard enabled spaces.
+            </p>
+            <p>
+              Progressive design showcases mixed materials, low panel heights, and layering materials for visual interest and privacy. Most importantly, a <span class="font-bold text-primary italic">kit of parts strategy</span> was implemented for easy Day 2 adds and facilities management.
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lg:col-span-4 lg:col-start-9">
+        <div class="bg-surface-variant p-10 border border-outline/30">
+          <h3 class="label-caps text-primary mb-10 border-b border-outline pb-4">Technical Vitals</h3>
+          <dl class="space-y-8">
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Furniture Budget</dt>
+              <dd class="font-display text-3xl text-primary">{project.budget}</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Square Footage</dt>
+              <dd class="font-display text-3xl text-primary">{project.sqft} SQ FT</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Timeline</dt>
+              <dd class="font-sans text-base text-on-surface-variant">{project.timeline}</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Design Stack</dt>
+              <dd class="font-sans text-base text-on-surface-variant">{project.software}</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Distribution Diagram -->
+  <section class="bg-surface-variant py-section-gap mb-section-gap overflow-hidden">
+    <div class="container-page">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-grid items-center">
+        <div class="lg:col-span-5 order-2 lg:order-1">
+          <h2 class="label-caps text-taupe-accent mb-6">Space Planning</h2>
+          <h3 class="font-display text-3xl md:text-5xl text-primary mb-8 leading-none uppercase break-words">Distribution Strategy</h3>
+          <p class="font-sans text-lg text-on-surface-variant">
+            A precise floor plate distribution ensuring equitable access to natural light and optimized flow between collaboration zones and focused work areas.
+          </p>
+        </div>
+        <div class="lg:col-span-7 order-1 lg:order-2 mb-12 lg:mb-0">
+          <div class="relative shadow-2xl">
+            <Image 
+              src={distributionImg} 
+              alt="Floor Distribution Diagram" 
+              class="w-full h-auto grayscale hover:grayscale-0 transition-all duration-700"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Presentation Showcase -->
+  <section class="container-page mb-section-gap">
+    <div class="mb-element-gap">
+      <h2 class="label-caps text-taupe-accent mb-4">Presentation</h2>
+      <h3 class="font-display text-3xl md:text-6xl text-primary leading-none uppercase break-words">Workstation Design Final</h3>
+    </div>
+    <div class="relative w-full aspect-video md:aspect-[21/9] overflow-hidden border border-outline/20">
+      <Image 
+        src={presentationImg} 
+        alt="Workstation Presentation" 
+        class="w-full h-full object-cover"
+      />
+    </div>
+  </section>
+
+  <!-- Involvement & Palette -->
+  <section class="container-page mb-section-gap">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-grid">
+      <div class="lg:col-span-6">
+        <Image 
+          src={paletteImg} 
+          alt="Material Palette" 
+          class="w-full h-auto border border-outline/20"
+        />
+        <p class="label-caps text-taupe-text mt-4 opacity-60">Material & Color Palette Selection</p>
+      </div>
+      <div class="lg:col-span-5 lg:col-start-8 flex flex-col justify-center">
+        <h2 class="label-caps text-taupe-accent mb-6">Involvement</h2>
+        <h3 class="font-display text-3xl md:text-5xl text-primary mb-8 leading-none uppercase break-words">Leadership & Mentorship</h3>
+        <p class="font-sans text-xl leading-relaxed text-on-surface-variant">
+          {project.leadership}
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Section -->
+  <section class="bg-primary py-section-gap mb-section-gap">
+    <div class="container-page text-center">
+      <blockquote class="max-w-4xl mx-auto">
+        <p class="font-display text-2xl md:text-6xl text-white italic leading-tight mb-10">
+          "{project.quote}"
+        </p>
+        <footer class="label-caps text-white/60 tracking-[0.3em]">— {project.quoteAuthor}</footer>
+      </blockquote>
+    </div>
+  </section>
+</div>
+
+<style>
+  section {
+    opacity: 0;
+    animation: fade-in 1s ease-out forwards;
+  }
+  
+  section:nth-child(1) { animation-delay: 0.1s; }
+  section:nth-child(2) { animation-delay: 0.3s; }
+  section:nth-child(3) { animation-delay: 0.5s; }
+  section:nth-child(4) { animation-delay: 0.7s; }
+  section:nth-child(5) { animation-delay: 0.9s; }
+  section:nth-child(6) { animation-delay: 1.1s; }
+</style>

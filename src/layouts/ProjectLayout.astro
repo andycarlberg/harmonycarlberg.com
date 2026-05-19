@@ -1,0 +1,21 @@
+---
+import ProjectNavigation from "../components/ProjectNavigation.astro";
+import Layout from "./Layout.astro";
+
+interface Props {
+  title: string;
+  description?: string;
+  prev?: { slug: string; title: string } | null;
+  next?: { slug: string; title: string } | null;
+}
+
+const { title, description, prev, next } = Astro.props;
+---
+
+<Layout title={title} description={description}>
+  <main class="pt-32" id="main-content">
+    <slot />
+  </main>
+
+  <ProjectNavigation prev={prev} next={next} />
+</Layout>

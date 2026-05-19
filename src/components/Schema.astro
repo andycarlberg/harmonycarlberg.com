@@ -1,0 +1,11 @@
+---
+import type { Person, WithContext } from "schema-dts";
+
+interface Props {
+  data: WithContext<Person>;
+}
+const { data } = Astro.props;
+
+const jsonLd = JSON.stringify(data, null, 2);
+---
+<script type="application/ld+json" set:html={jsonLd} />

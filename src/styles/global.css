@@ -1,78 +1,124 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: var(--slate-50);
-  --color-foreground: var(--slate-950);
+  /* Typography - Executive Narrative */
+  --font-display: "Cormorant Garamond", serif;
+  --font-sans: "Hanken Grotesk", sans-serif;
 
-  --color-card: var(--slate-50);
-  --color-card-foreground: var(--slate-950);
+  /* Color Palette - Executive Interior Narrative */
+  --color-primary: #171817; /* Deep Charcoal */
+  --color-secondary: #6c5e06; /* Muted Gold */
 
-  --color-popover: var(--slate-50);
-  --color-popover-foreground: var(--slate-950);
+  --color-surface: #fdf8f7; /* Architectural Neutral */
+  --color-surface-dim: #ddd9d8;
+  --color-surface-bright: #fdf8f7;
+  --color-surface-variant: #e5e2e1;
 
-  --color-primary: var(--slate-900);
-  --color-primary-foreground: var(--slate-50);
+  --color-on-surface: #1c1b1b;
+  --color-on-surface-variant: #454844;
 
-  --color-secondary: var(--slate-100);
-  --color-secondary-foreground: var(--slate-900);
+  --color-outline: #757873;
+  --color-outline-variant: #c5c7c2;
 
-  --color-muted: var(--slate-100);
-  --color-muted-foreground: var(--slate-500);
+  --color-taupe-accent: #7a6e62;
+  --color-taupe-text: #4a4540;
+  --color-warm-grey: #f4f1ee;
+  --color-charcoal-deep: #1a1a19;
+  --color-muted-sage: #7a8478;
 
-  --color-accent: var(--slate-100);
-  --color-accent-foreground: var(--slate-900);
+  /* Aliases for compatibility */
+  --color-background: var(--color-surface);
+  --color-on-background: var(--color-on-surface);
 
-  --color-destructive: var(--red-500);
-  --color-destructive-foreground: var(--slate-50);
+  /* Spacing System */
+  --spacing-margin-page: 5vw;
+  --spacing-gutter-grid: 2rem;
+  --spacing-section-gap: var(--section-gap);
+  --spacing-element-gap: 1.5rem;
+  --spacing-stack-sm: 0.5rem;
+  --spacing-stack-md: 1rem;
 
-  --color-border: var(--slate-200);
-  --color-input: var(--slate-200);
-  --color-ring: var(--slate-950);
+  /* Transitions */
+  --animate-fade-in: fade-in 0.8s ease-out forwards;
+}
+
+:root {
+  --section-gap: 4rem;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --section-gap: 6rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --section-gap: 8rem;
+  }
 }
 
 @layer base {
-  :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 214.3 32.1% 91.4%;
-    --input: 214.3 32.1% 91.4%;
-    --ring: 222.2 84% 4.9%;
-    --radius: 0.5rem;
+  html {
+    @apply antialiased scroll-smooth bg-surface text-on-surface;
+    font-size: 16px;
   }
 
-  .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 210 40% 98%;
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
+  body {
+    @apply m-0 p-0 font-sans min-h-screen selection:bg-taupe-accent/30 selection:text-primary;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display font-medium leading-tight text-primary;
+  }
+
+  a {
+    @apply no-underline transition-colors duration-300;
+  }
+
+  /* Sharp Corners Rule */
+  * {
+    border-radius: 0 !important;
+  }
+}
+
+/* Tailwind v4 Utility Definitions */
+@utility label-caps {
+  @apply font-sans text-[12px] font-bold tracking-[0.15em] uppercase;
+}
+
+@utility nav-link {
+  @apply font-sans text-[14px] font-medium tracking-[0.05em] text-on-surface-variant hover:text-primary relative py-2;
+}
+
+@utility nav-link-active {
+  @apply text-primary after:absolute after:bottom-0 after:left-0 after:w-full after:h-[1px] after:bg-primary;
+}
+
+@utility container-page {
+  @apply px-margin-page max-w-[1440px] mx-auto w-full;
+}
+
+@utility sharp-border {
+  @apply border border-outline-variant/30 rounded-none;
+}
+
+@utility skip-link {
+  @apply absolute left-[-9999px] top-auto w-1 h-1 overflow-hidden z-[9999] focus:static focus:w-auto focus:h-auto focus:px-6 focus:py-4 focus:bg-primary focus:text-white focus:label-caps;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }

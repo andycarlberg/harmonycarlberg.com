@@ -1,0 +1,175 @@
+---
+import { Icon } from "astro-icon/components";
+import { Image } from "astro:assets";
+
+// Project assets
+import birdsEyeImg from "../../assets/projects/edspaces-booth/birds-eye.jpg";
+import signageImg from "../../assets/projects/edspaces-booth/signage.jpg";
+
+const project = {
+  title: "EdSpaces Booth",
+  year: "2023",
+  sqft: "1,500",
+  timeline: "6 Months",
+  software: "CET Designer",
+  challenge:
+    "Create an exciting, inspiring Premier sponsor booth for the EdSpaces trade show that highlights The HON Company as a thought leader in the K-12 Education sector.",
+  strategy:
+    "Designed comprehensive product applications and a cohesive color palette for both classroom and administrative environments, ensuring a unified brand message across all spaces.",
+  involvement: [
+    {
+      area: "Design",
+      details:
+        "Concept collaboration, finish application, technical specifications, high-fidelity renderings, and detailed installation drawings.",
+    },
+    {
+      area: "Leadership",
+      details:
+        "Orchestrated cross-functional team coordination, managed complex project timelines, and led on-site installation efforts.",
+    },
+  ],
+  conditions: [
+    "Create exciting, inspiring Premier sponsor booth for EdSpaces trade show.",
+    "Highlight The HON Company as a thought leader in the K-12 Education sector.",
+    "Design product applications and color palette for classroom and administrative spaces.",
+  ],
+};
+---
+
+<div class="animate-fade-in">
+  <!-- Hero Section -->
+  <section class="relative h-[60vh] md:h-[80vh] w-full overflow-hidden mb-section-gap">
+    <Image 
+      src={birdsEyeImg} 
+      alt="EdSpaces Booth Bird's Eye View" 
+      class="w-full h-full object-cover"
+      widths={[800, 1600, 2400]}
+      sizes="100vw"
+      loading="eager"
+    />
+    <div class="absolute inset-0 bg-black/20"></div>
+    <div class="absolute bottom-margin-page left-margin-page">
+      <span class="label-caps text-white/80 mb-4 block">Trade Show / {project.year}</span>
+      <h1 class="font-display text-4xl md:text-6xl lg:text-9xl leading-[0.9] uppercase tracking-tighter text-white break-words">
+        {project.title}
+      </h1>
+    </div>
+  </section>
+
+  <!-- Overview & Vitals -->
+  <section class="container-page mb-section-gap">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-grid items-start">
+      <div class="lg:col-span-7">
+        <h2 class="label-caps text-taupe-accent mb-8">Strategic Goal</h2>
+        <p class="font-display text-2xl md:text-5xl text-primary leading-tight mb-12 break-words">
+          {project.challenge}
+        </p>
+        
+        <div class="prose prose-lg">
+          <h3 class="label-caps text-primary mb-4">Approach</h3>
+          <p class="font-sans text-xl text-on-surface-variant leading-relaxed">
+            {project.strategy}
+          </p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4 lg:col-start-9">
+        <div class="bg-surface-variant p-8 border border-outline/20">
+          <h3 class="label-caps text-primary mb-8 border-b border-outline/30 pb-4">Project Vitals</h3>
+          <dl class="space-y-6">
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px]">Scale</dt>
+              <dd class="font-display text-2xl text-primary">~{project.sqft} SQ FT</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px]">Timeline</dt>
+              <dd class="font-sans text-lg text-primary">{project.timeline}</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px]">Software Stack</dt>
+              <dd class="font-sans text-lg text-primary">{project.software}</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Split Detail Section -->
+  <section class="container-page mb-section-gap">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-grid items-center">
+      <div class="relative aspect-square overflow-hidden border border-outline/10">
+        <Image 
+          src={signageImg} 
+          alt="EdSpaces Signage Detail" 
+          class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+        />
+      </div>
+      <div class="lg:pl-12">
+        <h2 class="label-caps text-taupe-accent mb-6">Conditions of Success</h2>
+        <ul class="space-y-6">
+          {project.conditions.map((condition) => (
+            <li class="flex gap-4 items-start">
+              <span class="w-2 h-2 bg-taupe-accent mt-2 flex-shrink-0"></span>
+              <p class="font-sans text-lg text-on-surface-variant">{condition}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Involvement Section -->
+  <section class="bg-surface-variant py-section-gap mb-section-gap">
+    <div class="container-page">
+      <h2 class="label-caps text-taupe-accent mb-12 text-center">Direct Involvement</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-grid">
+        {project.involvement.map((item) => (
+          <div class="bg-white p-10 border border-outline/10 shadow-sm">
+            <h3 class="font-display text-3xl text-primary mb-4 uppercase">{item.area}</h3>
+            <p class="font-sans text-lg text-on-surface-variant leading-relaxed">
+              {item.details}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Link Section -->
+  <section class="container-page mb-section-gap">
+    <div class="max-w-3xl mx-auto bg-primary p-12 text-center">
+      <h2 class="label-caps text-white/60 mb-8">Event Highlights</h2>
+      <p class="font-display text-3xl md:text-4xl text-white italic mb-10">
+        Experience the booth flow and classroom furniture in action through our event coverage.
+      </p>
+      <a 
+        href="https://www.linkedin.com/posts/thehoncompany_honcompany-edspaces-classroomfurniture-ugcPost-7258140063799066624-HTlU?utm_source=share&utm_medium=member_desktop" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-3 label-caps bg-white text-primary px-10 py-5 hover:bg-taupe-accent hover:text-white transition-all active:scale-95"
+      >
+        Watch on LinkedIn
+        <Icon name="lucide:external-link" class="w-4 h-4" />
+      </a>
+    </div>
+  </section>
+</div>
+
+<style>
+  section {
+    opacity: 0;
+    animation: fade-in 1s ease-out forwards;
+  }
+  
+  section:nth-child(1) { animation-delay: 0.1s; }
+  section:nth-child(2) { animation-delay: 0.3s; }
+  section:nth-child(3) { animation-delay: 0.5s; }
+  section:nth-child(4) { animation-delay: 0.7s; }
+  section:nth-child(5) { animation-delay: 0.9s; }
+
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>

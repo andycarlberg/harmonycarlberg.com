@@ -1,5 +1,8 @@
 # build output
 dist/
+
+# Gemini / Antigravity
+.antigravitycli/
 # generated types
 .astro/
 

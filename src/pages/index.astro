@@ -1,12 +1,180 @@
 ---
+import { Icon } from "astro-icon/components";
+import { Image } from "astro:assets";
+// Assets
+import heroImage from "../assets/hero.jpg";
+import cafeImage from "../assets/projects/all-day-cafe.jpg";
+import corporateImage from "../assets/projects/corporate-workspace.png";
+import edspacesImage from "../assets/projects/edspaces-booth/birds-eye.jpg";
+import financialImage from "../assets/projects/financial-tech-hq/render-a1.jpg";
+import k12Image from "../assets/projects/k12-virtual-school.jpg";
+import ProjectCard from "../components/ProjectCard.astro";
 import Layout from "../layouts/Layout.astro";
+import type { Person, WithContext } from "schema-dts";
+
+const title = "Harmony Carlberg | Strategic Commercial Design";
+const description =
+  "Strategic Commercial Design for Evolving Workspaces. Curating high-performance environments that balance executive prestige with operational vitality.";
+
+const personSchema: WithContext<Person> = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Harmony Carlberg",
+  url: "https://www.harmonycarlberg.com",
+  image: "https://www.harmonycarlberg.com/og-image.jpg",
+  sameAs: ["https://linkedin.com/in/harmony-carlberg"],
+  jobTitle: "Senior Leader, Commercial Design",
+  description:
+    "Strategic senior leader with 12 years of commercial design experience, NCIDQ certified.",
+};
 ---
 
-<Layout title="Harmony Carlberg">
-	<main class="max-w-2xl mx-auto py-24 px-6">
-		<h1 class="text-4xl font-bold tracking-tight">Harmony Carlberg</h1>
-		<p class="mt-6 text-lg text-slate-600 dark:text-slate-400">
-			Welcome to my profile site.
-		</p>
-	</main>
+<Layout title={title} description={description} schema={personSchema}>
+  <main class="pt-24" id="main-content">
+    {/* Hero Section */}
+    <section aria-labelledby="hero-heading" class="relative w-full h-[85vh] min-h-[600px] flex items-center px-margin-page overflow-hidden">
+      <div class="absolute inset-0 z-0">
+        <div id="hero-parallax-container" class="w-full h-[150%] absolute -top-[25%] left-0">
+          <Image 
+            src={heroImage} 
+            alt="Architectural workspace design" 
+            widths={[1024, 1920, 2560]}
+            sizes="100vw"
+            loading="eager"
+            class="w-full h-full object-cover object-center grayscale-[20%] opacity-90"
+          />
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-r from-surface/80 to-surface/20"></div>
+      </div>
+      <div class="relative z-10 w-full max-w-4xl">
+        <div class="bg-surface/30 backdrop-blur-md p-6 md:p-14 border border-white/20 shadow-xl">
+          <h1 class="font-display text-[2.5rem] md:text-6xl text-primary mb-stack-md leading-tight text-balance uppercase tracking-tight" id="hero-heading">
+            Strategic Commercial Design for Evolving Workspaces.
+          </h1>
+          <p class="font-sans text-lg md:text-xl text-on-surface-variant max-w-xl mb-element-gap leading-relaxed">
+            Curating high-performance environments that balance executive prestige with operational vitality.
+          </p>
+          <div class="flex flex-col md:flex-row gap-4 md:gap-5">
+            <a aria-label="View Portfolio Projects" class="inline-flex items-center justify-center label-caps bg-charcoal-deep text-white px-10 py-5 hover:bg-opacity-90 transition-all active:scale-95 w-full md:min-w-[200px]" href="/portfolio">
+              View Portfolio
+            </a>
+            <a aria-label="Contact for collaboration" class="inline-flex items-center justify-center label-caps border border-charcoal-deep text-charcoal-deep px-10 py-5 hover:bg-charcoal-deep hover:text-white transition-all active:scale-95 w-full md:min-w-[200px]" href="/contact">
+              Get In Touch
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    {/* About Teaser */}
+    <section aria-labelledby="about-heading" class="py-section-gap px-margin-page bg-warm-grey" id="about">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-grid items-center">
+        <div class="md:col-span-5 md:col-start-2">
+          <h2 class="label-caps text-taupe-text mb-stack-sm tracking-widest" id="about-heading">Leadership & Vision</h2>
+          <p class="font-display text-5xl text-primary mb-stack-md">
+            Executive-level design thinking for modern enterprises.
+          </p>
+        </div>
+        <div class="md:col-span-5 md:col-start-8">
+          <div class="font-sans text-base text-on-surface-variant space-y-stack-md">
+            <p>With over a decade of experience steering complex commercial interiors, I approach space not merely as a container, but as a strategic asset. Holding an NCIDQ certification and a deep understanding of corporate dynamics, my methodology bridges the gap between visionary aesthetics and rigorous functionality.</p>
+            <p>My work involves guiding cross-functional teams, managing multi-million dollar budgets, and translating abstract brand values into tangible, high-impact architectural realities.</p>
+          </div>
+          <a aria-label="Read full biography" class="inline-flex items-center gap-2 label-caps text-primary border-b border-primary pb-1 mt-element-gap hover:text-taupe-accent hover:border-taupe-accent transition-colors" href="/about">
+            Read Full Bio <Icon name="lucide:arrow-right" class="w-3.5 h-3.5" />
+          </a>
+        </div>
+      </div>
+    </section>
+
+    {/* Portfolio Highlights */}
+    <section aria-labelledby="portfolio-heading" class="py-section-gap px-margin-page overflow-hidden" id="portfolio">
+      <div class="max-w-[1440px] mx-auto">
+        <header class="mb-element-gap flex flex-col md:flex-row justify-between items-baseline gap-4">
+          <h2 class="font-display text-5xl md:text-7xl text-primary" id="portfolio-heading">Selected Works</h2>
+          <a aria-label="View all projects" class="inline-flex items-center gap-2 label-caps text-taupe-text hover:text-primary transition-colors border-b border-taupe-text/30 pb-1" href="/portfolio">
+            View All Projects <Icon name="lucide:arrow-right" class="w-3.5 h-3.5" />
+          </a>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-y-24 md:gap-y-16">
+          {/* Latest Project: Corporate Workspace (Large Feature) */}
+          <div class="md:col-span-8 md:relative z-10">
+            <ProjectCard 
+              title="Corporate Workspace" 
+              category="Corporate Workspace" 
+              image={corporateImage} 
+              link="/portfolio/corporate-workspace" 
+              year="2024"
+              class="w-full"
+            />
+          </div>
+
+          {/* Second Project: K-12 Virtual School (Overlapping Right) */}
+          <div class="md:col-span-6 md:col-start-7 md:-mt-32 md:relative z-20">
+            <ProjectCard 
+              title="K-12 Virtual School" 
+              category="Education" 
+              image={k12Image} 
+              link="/portfolio/k12-virtual-school" 
+              year="2023"
+              class="w-full"
+              align="right"
+            />
+          </div>
+
+          {/* Third Project: EdSpaces Booth (Overlapping Center-Left) */}
+          <div class="md:col-span-6 md:col-start-2 md:-mt-24 md:relative z-30">
+            <ProjectCard 
+              title="EdSpaces Booth" 
+              category="Trade Show" 
+              image={edspacesImage} 
+              link="/portfolio/edspaces-booth" 
+              year="2023"
+              class="w-full"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 </Layout>
+
+<script>
+  // Hero Parallax Logic (Scroll + Mouse)
+  const heroParallax = document.getElementById('hero-parallax-container');
+  const heroSection = heroParallax?.closest('section');
+  
+  if (heroParallax && heroSection) {
+    let scrollY = 0;
+    let mouseX = 0;
+    let mouseY = 0;
+    let targetMouseX = 0;
+    let targetMouseY = 0;
+
+    // Smooth lerp for mouse movement
+    const lerp = (start, end, factor) => start + (end - start) * factor;
+
+    window.addEventListener('scroll', () => {
+      scrollY = window.scrollY;
+    }, { passive: true });
+
+    heroSection.addEventListener('mousemove', (e) => {
+      targetMouseX = (e.clientX - window.innerWidth / 2) * 0.05;
+      targetMouseY = (e.clientY - window.innerHeight / 2) * 0.05;
+    }, { passive: true });
+
+    const update = () => {
+      if (scrollY < window.innerHeight) {
+        mouseX = lerp(mouseX, targetMouseX, 0.1);
+        mouseY = lerp(mouseY, targetMouseY, 0.1);
+        
+        const scrollTranslateY = scrollY * 0.3;
+        heroParallax.style.transform = `translate3d(${mouseX}px, ${scrollTranslateY + mouseY}px, 0) scale(1.05)`;
+      }
+      requestAnimationFrame(update);
+    };
+
+    update();
+  }
+</script>

@@ -1,0 +1,69 @@
+---
+import AllDayCafe from "../../components/portfolio/AllDayCafe.astro";
+
+import CorporateWorkspace from "../../components/portfolio/CorporateWorkspace.astro";
+import EdSpacesBooth from "../../components/portfolio/EdSpacesBooth.astro";
+import FinancialTechHQ from "../../components/portfolio/FinancialTechHQ.astro";
+import K12VirtualSchool from "../../components/portfolio/K12VirtualSchool.astro";
+import ProjectLayout from "../../layouts/ProjectLayout.astro";
+
+export const prerender = true;
+
+export async function getStaticPaths() {
+  const projects = [
+    { slug: "corporate-workspace", title: "Corporate Workspace", year: 2024 },
+    { slug: "k12-virtual-school", title: "K-12 Virtual School", year: 2023 },
+    { slug: "all-day-cafe", title: "All Day Cafe", year: 2023 },
+    { slug: "edspaces-booth", title: "EdSpaces Booth", year: 2023 },
+    { slug: "financial-tech-hq", title: "Financial Tech HQ", year: 2016 },
+  ];
+
+  // Sort by year descending
+  const sortedProjects = [...projects].sort((a, b) => b.year - a.year);
+
+  return sortedProjects.map((project, index) => {
+    // Looping logic: first project's prev is the last project, last project's next is the first project
+    const prev =
+      sortedProjects[
+        (index - 1 + sortedProjects.length) % sortedProjects.length
+      ];
+    const next = sortedProjects[(index + 1) % sortedProjects.length];
+
+    return {
+      params: { slug: project.slug },
+      props: { project, prev, next },
+    };
+  });
+}
+
+const { project, prev, next } = Astro.props;
+const { slug } = Astro.params;
+
+if (!project) {
+  return Astro.redirect("/404");
+}
+---
+
+<ProjectLayout 
+  title={`${project.title} - Harmony Carlberg`} 
+  description={project.title}
+  prev={prev}
+  next={next}
+>
+  {slug === "corporate-workspace" ? (
+    <CorporateWorkspace />
+  ) : slug === "all-day-cafe" ? (
+    <AllDayCafe />
+  ) : slug === "k12-virtual-school" ? (
+    <K12VirtualSchool />
+  ) : slug === "edspaces-booth" ? (
+    <EdSpacesBooth />
+  ) : slug === "financial-tech-hq" ? (
+    <FinancialTechHQ />
+  ) : (
+    <div class="px-margin-page py-20">
+      <h1 class="font-display text-6xl uppercase">{project.title}</h1>
+      <p class="mt-8 font-sans text-xl">Project details coming soon.</p>
+    </div>
+  )}
+</ProjectLayout>

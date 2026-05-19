@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Harmony Carlberg | Strategic Commercial Design</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                            "secondary": "#6c5e06",
+                            "on-secondary-container": "#73640e",
+                            "secondary-container": "#f7e382",
+                            "surface-container": "#f1edec",
+                            "primary-fixed-dim": "#c8c6c4",
+                            "inverse-surface": "#313030",
+                            "surface-container-lowest": "#ffffff",
+                            "muted-sage": "#7A8478",
+                            "inverse-on-surface": "#f4f0ef",
+                            "surface-variant": "#e5e2e1",
+                            "on-primary": "#ffffff",
+                            "tertiary-container": "#2e2b2b",
+                            "primary": "#171817",
+                            "surface-bright": "#fdf8f7",
+                            "on-secondary-fixed": "#211b00",
+                            "surface-dim": "#ddd9d8",
+                            "on-error-container": "#93000a",
+                            "secondary-fixed-dim": "#dac769",
+                            "surface-container-low": "#f7f3f2",
+                            "on-primary-fixed": "#1b1c1b",
+                            "inverse-primary": "#c8c6c4",
+                            "error-container": "#ffdad6",
+                            "error": "#ba1a1a",
+                            "on-tertiary": "#ffffff",
+                            "outline-variant": "#c5c7c2",
+                            "on-secondary": "#ffffff",
+                            "on-tertiary-container": "#979291",
+                            "on-primary-container": "#949391",
+                            "surface-tint": "#5f5e5d",
+                            "surface-container-high": "#ebe7e6",
+                            "tertiary": "#191717",
+                            "on-background": "#1c1b1b",
+                            "surface": "#fdf8f7",
+                            "on-surface": "#1c1b1b",
+                            "on-error": "#ffffff",
+                            "warm-grey": "#F4F1EE",
+                            "on-primary-fixed-variant": "#474745",
+                            "primary-fixed": "#e4e2e0",
+                            "taupe-accent": "#A39382",
+                            "secondary-fixed": "#f7e382",
+                            "background": "#fdf8f7",
+                            "on-secondary-fixed-variant": "#524700",
+                            "on-tertiary-fixed-variant": "#494646",
+                            "on-surface-variant": "#454844",
+                            "primary-container": "#2c2c2b",
+                            "charcoal-deep": "#1A1A19",
+                            "surface-container-highest": "#e5e2e1",
+                            "tertiary-fixed": "#e8e1e0",
+                            "on-tertiary-fixed": "#1e1b1b",
+                            "outline": "#757873",
+                            "tertiary-fixed-dim": "#cbc5c5"
+                    },
+                    "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                    },
+                    "spacing": {
+                            "gutter-grid": "2rem",
+                            "stack-sm": "0.5rem",
+                            "section-gap": "8rem",
+                            "stack-md": "1rem",
+                            "element-gap": "1.5rem",
+                            "margin-page": "5vw"
+                    },
+                    "fontFamily": {
+                            "nav-link": [
+                                    "Hanken Grotesk"
+                            ],
+                            "display-lg": [
+                                    "Bodoni Moda"
+                            ],
+                            "label-caps": [
+                                    "Hanken Grotesk"
+                            ],
+                            "headline-md": [
+                                    "Bodoni Moda"
+                            ],
+                            "headline-lg-mobile": [
+                                    "Bodoni Moda"
+                            ],
+                            "headline-lg": [
+                                    "Bodoni Moda"
+                            ],
+                            "body-md": [
+                                    "Hanken Grotesk"
+                            ],
+                            "body-lg": [
+                                    "Hanken Grotesk"
+                            ]
+                    },
+                    "fontSize": {
+                            "nav-link": [
+                                    "14px",
+                                    {
+                                            "lineHeight": "1.0",
+                                            "letterSpacing": "0.05em",
+                                            "fontWeight": "500"
+                                    }
+                            ],
+                            "display-lg": [
+                                    "64px",
+                                    {
+                                            "lineHeight": "1.1",
+                                            "letterSpacing": "-0.02em",
+                                            "fontWeight": "600"
+                                    }
+                            ],
+                            "label-caps": [
+                                    "12px",
+                                    {
+                                            "lineHeight": "1.2",
+                                            "letterSpacing": "0.15em",
+                                            "fontWeight": "700"
+                                    }
+                            ],
+                            "headline-md": [
+                                    "28px",
+                                    {
+                                            "lineHeight": "1.3",
+                                            "fontWeight": "500"
+                                    }
+                            ],
+                            "headline-lg-mobile": [
+                                    "32px",
+                                    {
+                                            "lineHeight": "1.2",
+                                            "fontWeight": "500"
+                                    }
+                            ],
+                            "headline-lg": [
+                                    "40px",
+                                    {
+                                            "lineHeight": "1.2",
+                                            "fontWeight": "500"
+                                    }
+                            ],
+                            "body-md": [
+                                    "16px",
+                                    {
+                                            "lineHeight": "1.6",
+                                            "fontWeight": "400"
+                                    }
+                            ],
+                            "body-lg": [
+                                    "18px",
+                                    {
+                                            "lineHeight": "1.7",
+                                            "fontWeight": "400"
+                                    }
+                            ]
+                    }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-taupe-accent selection:text-white">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface/90 backdrop-blur-md border-b border-taupe-accent/20 dark:border-outline-variant/20 transition-all duration-300" id="main-header">
+<div class="flex justify-between items-center w-full px-margin-page py-6 max-w-[1440px] mx-auto">
+<a aria-label="Harmony Carlberg Home" class="font-display-lg text-headline-md tracking-tighter text-primary dark:text-primary-fixed hover:opacity-70 transition-opacity" href="#">
+                HARMONY CARLBERG
+            </a>
+<nav aria-label="Main Navigation" class="hidden md:flex gap-element-gap items-center">
+<a aria-current="page" class="font-nav-link text-nav-link text-primary dark:text-primary-fixed border-b border-primary dark:border-primary-fixed pb-1 hover:opacity-70 transition-opacity" href="#portfolio">Portfolio</a>
+<a class="font-nav-link text-nav-link text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300 hover:opacity-70" href="#process">Process</a>
+<a class="font-nav-link text-nav-link text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300 hover:opacity-70" href="#about">About</a>
+<a class="font-nav-link text-nav-link text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300 hover:opacity-70" href="#contact">Contact</a>
+<a aria-label="Inquire about services" class="font-label-caps text-label-caps bg-charcoal-deep text-white px-8 py-3 rounded-none hover:bg-opacity-90 transition-colors ml-4 focus:ring-2 focus:ring-offset-2 focus:ring-charcoal-deep focus:outline-none" href="#inquire">Inquire</a>
+</nav>
+<button aria-expanded="false" aria-label="Open menu" class="md:hidden text-primary p-2 focus:outline-none focus:ring-2 focus:ring-primary">
+<span aria-hidden="true" class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="pt-24" id="main-content">
+<!-- Hero Section -->
+<section aria-labelledby="hero-heading" class="relative w-full h-[80vh] min-h-[600px] flex items-center px-margin-page">
+<div class="absolute inset-0 z-0">
+<img alt="" aria-hidden="true" class="w-full h-full object-cover object-center grayscale-[20%] opacity-90" src="https://lh3.googleusercontent.com/aida/ADBb0ujBCHvHYDF8qRdrsZVIwxRaspXbdrwiDvfawTOZDpVWg180gTy7jsdcT0sFv3OlVSSfzu0SNZgHWtmZSalEsWeUOs2ao1o8SzqpeU3gj1Ay8qlL6NwRsH8J4YXJTCFm0KSR0yeWyS6hRuLFhgTx8no0O17Ptg-5GimC14kHtYzKq3VjgMtTbS8CTF203p-sFh9Zpw1yg9z1AEQlIj-tSWyuThsUwaHqjyFKN5pD4KftO9yb1-K8AtmQDWRE"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface/80 to-surface/20"></div>
+</div>
+<div class="relative z-10 max-w-3xl">
+<h1 class="font-display-lg text-display-lg text-primary mb-stack-md leading-tight text-balance" id="hero-heading">
+                    Strategic Commercial Design for Evolving Workspaces.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl mb-element-gap">
+                    Curating high-performance environments that balance executive prestige with operational vitality.
+                </p>
+<a aria-label="View Portfolio Projects" class="inline-flex items-center justify-center font-label-caps text-label-caps bg-charcoal-deep text-white px-8 py-4 rounded-none hover:bg-opacity-90 transition-colors focus:ring-2 focus:ring-offset-2 focus:ring-charcoal-deep focus:outline-none min-w-[200px]" href="#portfolio">
+                    View Portfolio
+                </a>
+</div>
+</section>
+<!-- About Teaser -->
+<section aria-labelledby="about-heading" class="py-section-gap px-margin-page bg-warm-grey" id="about">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-grid items-center">
+<div class="md:col-span-5 md:col-start-2">
+<h2 class="font-label-caps text-label-caps text-taupe-accent mb-stack-sm tracking-widest uppercase" id="about-heading">Leadership &amp; Vision</h2>
+<p class="font-headline-lg text-headline-lg md:text-headline-lg text-primary mb-stack-md">
+                        Executive-level design thinking for modern enterprises.
+                    </p>
+</div>
+<div class="md:col-span-5 md:col-start-8">
+<div class="font-body-md text-body-md text-on-surface-variant space-y-stack-md">
+<!-- Simulated Document Content -->
+<p>With over a decade of experience steering complex commercial interiors, I approach space not merely as a container, but as a strategic asset. Holding an NCIDQ certification and a deep understanding of corporate dynamics, my methodology bridges the gap between visionary aesthetics and rigorous functionality.</p>
+<p>My work involves guiding cross-functional teams, managing multi-million dollar budgets, and translating abstract brand values into tangible, high-impact architectural realities.</p>
+</div>
+<a aria-label="Read full biography" class="inline-flex items-center gap-2 font-label-caps text-label-caps text-primary border-b border-primary pb-1 mt-element-gap hover:text-taupe-accent hover:border-taupe-accent transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary" href="#about-detailed">
+                        Read Full Bio <span aria-hidden="true" class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Portfolio Highlights (Bento/Asymmetric Grid) -->
+<section aria-labelledby="portfolio-heading" class="py-section-gap px-margin-page" id="portfolio">
+<div class="max-w-[1440px] mx-auto">
+<header class="mb-element-gap flex justify-between items-end">
+<div>
+<h2 class="font-headline-lg text-headline-lg md:text-headline-lg text-primary" id="portfolio-heading">Selected Works</h2>
+</div>
+<a aria-label="View all projects" class="hidden md:inline-flex items-center gap-2 font-label-caps text-label-caps text-taupe-accent hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary" href="#all-projects">
+                        View All <span aria-hidden="true" class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-grid">
+<!-- Featured Project (Spans 8 cols) -->
+<article class="md:col-span-8 group relative flex flex-col focus-within:ring-2 focus-within:ring-offset-2 focus-within:ring-primary">
+<div class="relative w-full aspect-[16/9] overflow-hidden bg-surface-variant mb-stack-md">
+<img alt="Corporate Headquarters Interior" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sweeping, wide-angle shot of a high-end corporate headquarters interior. The space is vast and modern, characterized by exposed concrete ceilings, warm oak paneling, and expansive floor-to-ceiling windows flooding the room with soft, natural daylight. The layout is open-plan but structured, featuring sleek, minimalist workstations and glass-enclosed meeting rooms. The lighting is architectural and discreet, creating a bright, sophisticated light-mode aesthetic. The color palette emphasizes warm greys, crisp whites, and deep charcoal accents, exuding an authoritative and refined executive atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDedcEq0l0NblWv3e5VIQ1jLpLfXe_7wY1-mHCwX2hAth96XJkyPFzyW2Cj-ADr6qoSTL0B2PQjCn8j7a_Q6lUWwq21SAMyMm5OVUSsqdqKOCgxqNgcrHUTRrOUVwwcw9RG2mWjc6g1XwjwZDu9Q31BE_CJEAUex4Y7ZTYnJ5ndKlM4QLNzG8XE2XfmcmezV91nzgx6wY-TsKY3EJfP50dKULzLCCYMxme3qfbPsjE0ypRTyu2L6cEEzI-ZpdHeaAYIWeUrXu_3SRdP"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-caps text-label-caps text-taupe-accent block mb-1">Corporate Workspace</span>
+<h3 class="font-headline-md text-headline-md text-primary">
+<a class="focus:outline-none before:absolute before:inset-0" href="#project-1">Global Tech Hub</a>
+</h3>
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant hidden md:block">2023</span>
+</div>
+</article>
+<!-- Secondary Project (Spans 4 cols) -->
+<article class="md:col-span-4 group relative flex flex-col mt-element-gap md:mt-24 focus-within:ring-2 focus-within:ring-offset-2 focus-within:ring-primary">
+<div class="relative w-full aspect-[4/5] overflow-hidden bg-surface-variant mb-stack-md">
+<img alt="All Day Cafe Concept" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A meticulously composed shot of a modern all-day corporate cafe area. The environment is designed for collaboration and relaxation, featuring a mix of high-top wooden tables, plush booth seating upholstered in a muted sage fabric, and a striking central barista counter clad in ribbed stone. The lighting is warm and inviting, utilizing suspended modern brass pendants. The scene is bright and airy, adhering to a sophisticated light-mode palette of warm greys, whites, and natural wood tones. The mood is calm, professional, and elegantly understated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAo7Md2EVSrjzV76T-8sLj-zHI2CaBCblL4Jc0I1RR19rQeFvgUQaKtcGyJ2_oub6BCDpipIKyctQGu-B1Ch2Qv7jEvP19ePTV2lwD10wya2ANBEK-iHUmCEyNTaJDb0EB0v1wdgxeC_XTb4T8pmG9oZsCFmzLiqrfcmFwVNm0ZxdfTu6xBGnDcEV6HU4O1ACU6bojy3B5O97lqzmEHJxkwdaZF8ZGilGDvifulvOe2JoOsSpdMHzRzKzOAeHfnhwWQy82-d2nRZCCd"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-caps text-label-caps text-taupe-accent block mb-1">Hospitality / Workplace</span>
+<h3 class="font-headline-md text-headline-md text-primary">
+<a class="focus:outline-none before:absolute before:inset-0" href="#project-2">The Commons</a>
+</h3>
+</div>
+</div>
+</article>
+<!-- Tertiary Project (Spans 5 cols) -->
+<article class="md:col-span-5 group relative flex flex-col md:-mt-32 focus-within:ring-2 focus-within:ring-offset-2 focus-within:ring-primary">
+<div class="relative w-full aspect-[4/3] overflow-hidden bg-surface-variant mb-stack-md">
+<img alt="Executive Boardroom Design" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An interior photograph of a pristine, high-end executive boardroom. The focal point is a massive, bespoke marble conference table surrounded by sleek, ergonomic leather chairs in deep charcoal. The walls are paneled in dark walnut, contrasting sharply with the bright, floor-to-ceiling windows on one side. A minimalist, linear LED chandelier hangs above the table. The lighting is a mix of bright natural daylight and precise architectural illumination, maintaining a clean, light-mode feel overall despite the rich materials. The aesthetic is highly authoritative, strategic, and impeccably refined." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVRjjaOgRyNbhMSxl0eQmranS4wZDTBO3gr6SEAGIVDXJn0dCmyxew82B5cueU4nP0aHbeXESXfnWluG_9mKPuv0bKgfiQCtBhOpZNimemuZIIZK_q9BYMrfqiDyG338YDPHsgibaZwD0sGsgIgU13_I59nWV5BmRQpEThGp0wcGErTQqWDIvRLformZIVBEeoEH-Kvt8ji877YgBYuFtXGps4lYSw6ybmHUdKua1UhIHbj0qA1QbpyyZlo8KW960Cl1rDFvJz6VL4"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300"></div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-caps text-label-caps text-taupe-accent block mb-1">Executive Suite</span>
+<h3 class="font-headline-md text-headline-md text-primary">
+<a class="focus:outline-none before:absolute before:inset-0" href="#project-3">Financial HQ</a>
+</h3>
+</div>
+</div>
+</article>
+</div>
+<div class="mt-element-gap text-center md:hidden">
+<a aria-label="View all portfolio projects" class="inline-flex items-center justify-center font-label-caps text-label-caps border border-charcoal-deep text-charcoal-deep px-8 py-4 rounded-none hover:bg-charcoal-deep hover:text-white transition-colors focus:ring-2 focus:ring-offset-2 focus:ring-charcoal-deep focus:outline-none w-full" href="#all-projects">
+                        View All Projects
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full px-margin-page py-section-gap grid grid-cols-1 md:grid-cols-4 gap-gutter-grid bg-surface-container-high dark:bg-tertiary-container" role="contentinfo">
+<div class="md:col-span-1">
+<a aria-label="Harmony Carlberg Home" class="font-display-lg text-headline-md text-primary dark:text-primary-fixed mb-stack-md block" href="#">
+                HARMONY CARLBERG
+            </a>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant max-w-xs mt-4">
+                Strategic Commercial Design for Evolving Workspaces.
+            </p>
+</div>
+<div class="md:col-span-2 md:col-start-3 flex flex-col md:flex-row justify-between gap-element-gap">
+<nav aria-label="Footer Navigation">
+<ul class="space-y-stack-sm">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-taupe-accent transition-colors" href="#portfolio">Portfolio</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-taupe-accent transition-colors" href="#process">Process</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-taupe-accent transition-colors" href="#about">About</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-taupe-accent transition-colors" href="#contact">Contact</a></li>
+</ul>
+</nav>
+<nav aria-label="Legal and Social Links">
+<ul class="space-y-stack-sm">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-taupe-accent transition-colors" href="#linkedin">LinkedIn</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-taupe-accent transition-colors" href="#instagram">Instagram</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-taupe-accent transition-colors" href="#terms">Terms</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-taupe-accent transition-colors" href="#privacy">Privacy</a></li>
+</ul>
+</nav>
+</div>
+<div class="md:col-span-4 mt-element-gap pt-stack-md border-t border-taupe-accent/20 dark:border-outline-variant/20 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant">
+                © 2024 Harmony Carlberg. All Rights Reserved.
+            </p>
+<a aria-label="Back to top" class="font-label-caps text-label-caps text-taupe-accent hover:text-primary transition-colors flex items-center gap-1 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary" href="#top">
+                Top <span aria-hidden="true" class="material-symbols-outlined text-[16px]">arrow_upward</span>
+</a>
+</div>
+</footer>
+<script>
+        // Simple header scroll effect
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('bg-surface/95', 'shadow-sm');
+                header.classList.remove('bg-surface/90');
+            } else {
+                header.classList.remove('bg-surface/95', 'shadow-sm');
+                header.classList.add('bg-surface/90');
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,163 @@
+---
+import { Image } from "astro:assets";
+
+// High-res project assets
+import commonImg from "../../assets/projects/all-day-cafe/common.jpg";
+import floorplanImg from "../../assets/projects/all-day-cafe/floorplan.jpg";
+
+const project = {
+  title: "All Day Cafe",
+  year: "2023",
+  budget: "$125k",
+  sqft: "3,000",
+  timeline: "5 months (Concept to Install)",
+  software: "CET Designer, PowerPoint, Miro",
+  involvement: {
+    design: [
+      "Interviews with employees to understand use case and existing pain points.",
+      "Calculate minimum seating needs, on-site observation study of wayfinding, circulation, and utilization.",
+      "Color palette collaboration, iterate on product mix and applications, and provide technical expertise on power accessories.",
+    ],
+    leadership: [
+      "Develop workbook standard for campus projects and presentation format for leadership review and sign-off.",
+      "Lead presenter at Schematic Design, and Design Development phases.",
+      "Final review of installation drawings and BOM order.",
+    ],
+  },
+};
+---
+
+<div class="animate-fade-in">
+  <!-- Immersive Hero -->
+  <section class="relative h-[60vh] md:h-[80vh] w-full overflow-hidden mb-section-gap">
+    <Image 
+      src={commonImg} 
+      alt="All Day Cafe High Impact Common Area" 
+      class="w-full h-full object-cover grayscale-[10%] hover:grayscale-0 transition-all duration-1000"
+      widths={[800, 1600, 2400]}
+      sizes="100vw"
+      loading="eager"
+    />
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-black/30"></div>
+    <div class="absolute bottom-margin-page left-margin-page text-white">
+      <span class="label-caps opacity-80 mb-4 block">Hospitality / {project.year}</span>
+      <h1 class="font-display text-4xl md:text-6xl lg:text-[10rem] leading-[0.9] uppercase tracking-tighter text-white break-words">
+        {project.title}
+      </h1>
+    </div>
+  </section>
+
+  <!-- Introduction & Technical Vitals -->
+  <section class="container-page mb-section-gap">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-grid">
+      <div class="lg:col-span-7">
+        <h2 class="label-caps text-taupe-accent mb-8">Conditions of Success</h2>
+        <div class="space-y-12">
+          <p class="font-display text-4xl md:text-5xl text-primary leading-tight">
+            Creating a versatile environment that <span class="italic text-taupe-accent">facilitates logistics</span> for customer visits while serving as a high-performance hub for employee focus and collaboration.
+          </p>
+          <div class="font-sans text-lg text-on-surface-variant max-w-2xl space-y-6">
+            <p>
+              The primary objective was to provide a floor plate design that showcases <span class="font-bold text-primary">visual brand language</span>, allowing the sales team to tell compelling product stories during tours.
+            </p>
+            <p>
+              The space was meticulously planned to host medium to large groups, ensuring both operational efficiency and a premium brand experience.
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="lg:col-span-4 lg:col-start-9">
+        <div class="bg-surface-variant p-10 border border-outline/30">
+          <h3 class="label-caps text-primary mb-10 border-b border-outline pb-4">Technical Vitals</h3>
+          <dl class="space-y-8">
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Furniture Budget</dt>
+              <dd class="font-display text-3xl text-primary">{project.budget}</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Square Footage</dt>
+              <dd class="font-display text-3xl text-primary">{project.sqft} SQ FT</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Timeline</dt>
+              <dd class="font-sans text-base text-on-surface-variant">{project.timeline}</dd>
+            </div>
+            <div>
+              <dt class="label-caps text-taupe-text text-[10px] mb-1">Design Stack</dt>
+              <dd class="font-sans text-base text-on-surface-variant">{project.software}</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Space Planning Showcase -->
+  <section class="bg-surface-variant py-section-gap mb-section-gap overflow-hidden">
+    <div class="container-page">
+      <div class="mb-element-gap text-center max-w-3xl mx-auto">
+        <h2 class="label-caps text-taupe-accent mb-6">Space Planning</h2>
+        <h3 class="font-display text-3xl md:text-5xl text-primary mb-8 leading-none uppercase break-words">2D Floor Plan Strategy</h3>
+        <p class="font-sans text-lg text-on-surface-variant italic">
+          An optimized layout derived from direct observation studies to improve wayfinding and circulation.
+        </p>
+      </div>
+      <div class="relative shadow-2xl border border-outline/20 bg-white">
+        <Image 
+          src={floorplanImg} 
+          alt="2D Floor Plan Strategy" 
+          class="w-full h-auto"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Involvement -->
+  <section class="container-page mb-section-gap">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-grid">
+      <div class="lg:col-span-12 mb-stack-lg">
+        <h2 class="label-caps text-taupe-accent border-b border-outline pb-4">Professional Involvement</h2>
+      </div>
+      
+      <div class="lg:col-span-6 space-y-8">
+        <h3 class="font-display text-4xl text-primary uppercase">Design & Strategy</h3>
+        <ul class="space-y-6">
+          {project.involvement.design.map(item => (
+            <li class="flex gap-4 items-start">
+              <span class="w-1.5 h-1.5 bg-taupe-accent mt-2 flex-shrink-0"></span>
+              <p class="font-sans text-lg text-on-surface-variant">{item}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="lg:col-span-5 lg:col-start-8 space-y-8">
+        <h3 class="font-display text-4xl text-primary uppercase">Leadership</h3>
+        <ul class="space-y-6">
+          {project.involvement.leadership.map(item => (
+            <li class="flex gap-4 items-start">
+              <span class="w-1.5 h-1.5 bg-primary mt-2 flex-shrink-0"></span>
+              <p class="font-sans text-lg text-on-surface-variant">{item}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+</div>
+
+<style>
+  section {
+    opacity: 0;
+    animation: fade-in 1s ease-out forwards;
+  }
+  
+  section:nth-child(1) { animation-delay: 0.1s; }
+  section:nth-child(2) { animation-delay: 0.3s; }
+  section:nth-child(3) { animation-delay: 0.5s; }
+  section:nth-child(4) { animation-delay: 0.7s; }
+  section:nth-child(5) { animation-delay: 0.9s; }
+</style>

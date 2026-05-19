@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About - Harmony Carlberg</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#6c5e06",
+                        "on-secondary-container": "#73640e",
+                        "secondary-container": "#f7e382",
+                        "surface-container": "#f1edec",
+                        "primary-fixed-dim": "#c8c6c4",
+                        "inverse-surface": "#313030",
+                        "surface-container-lowest": "#ffffff",
+                        "muted-sage": "#7A8478",
+                        "inverse-on-surface": "#f4f0ef",
+                        "surface-variant": "#e5e2e1",
+                        "on-primary": "#ffffff",
+                        "tertiary-container": "#2e2b2b",
+                        "primary": "#171817",
+                        "surface-bright": "#fdf8f7",
+                        "on-secondary-fixed": "#211b00",
+                        "surface-dim": "#ddd9d8",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#dac769",
+                        "surface-container-low": "#f7f3f2",
+                        "on-primary-fixed": "#1b1c1b",
+                        "inverse-primary": "#c8c6c4",
+                        "error-container": "#ffdad6",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#c5c7c2",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#979291",
+                        "on-primary-container": "#949391",
+                        "surface-tint": "#5f5e5d",
+                        "surface-container-high": "#ebe7e6",
+                        "tertiary": "#191717",
+                        "on-background": "#1c1b1b",
+                        "surface": "#fdf8f7",
+                        "on-surface": "#1c1b1b",
+                        "on-error": "#ffffff",
+                        "warm-grey": "#F4F1EE",
+                        "on-primary-fixed-variant": "#474745",
+                        "primary-fixed": "#e4e2e0",
+                        "taupe-accent": "#A39382",
+                        "secondary-fixed": "#f7e382",
+                        "background": "#fdf8f7",
+                        "on-secondary-fixed-variant": "#524700",
+                        "on-tertiary-fixed-variant": "#494646",
+                        "on-surface-variant": "#454844",
+                        "primary-container": "#2c2c2b",
+                        "charcoal-deep": "#1A1A19",
+                        "surface-container-highest": "#e5e2e1",
+                        "tertiary-fixed": "#e8e1e0",
+                        "on-tertiary-fixed": "#1e1b1b",
+                        "outline": "#757873",
+                        "tertiary-fixed-dim": "#cbc5c5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter-grid": "2rem",
+                        "stack-sm": "0.5rem",
+                        "section-gap": "8rem",
+                        "stack-md": "1rem",
+                        "element-gap": "1.5rem",
+                        "margin-page": "5vw"
+                    },
+                    "fontFamily": {
+                        "nav-link": ["Hanken Grotesk"],
+                        "display-lg": ["Bodoni Moda"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "headline-md": ["Bodoni Moda"],
+                        "headline-lg-mobile": ["Bodoni Moda"],
+                        "headline-lg": ["Bodoni Moda"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "nav-link": ["14px", { "lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "display-lg": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "1.2", "letterSpacing": "0.15em", "fontWeight": "700" }],
+                        "headline-md": ["28px", { "lineHeight": "1.3", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "headline-lg": ["40px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.7", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-taupe-accent selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 dark:bg-surface/90 backdrop-blur-md border-b border-taupe-accent/20 dark:border-outline-variant/20 transition-all duration-300" id="topNav">
+<div class="flex justify-between items-center w-full px-margin-page py-6 max-w-[1440px] mx-auto">
+<a class="font-display-lg text-headline-md tracking-tighter text-primary dark:text-primary-fixed hover:opacity-70 transition-opacity" href="#">
+                HARMONY CARLBERG
+            </a>
+<!-- Desktop Nav -->
+<div class="hidden md:flex items-center gap-element-gap">
+<a class="font-nav-link text-nav-link text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300 hover:opacity-70" href="#">Portfolio</a>
+<a class="font-nav-link text-nav-link text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300 hover:opacity-70" href="#">Process</a>
+<a class="font-nav-link text-nav-link text-primary dark:text-primary-fixed border-b border-primary dark:border-primary-fixed pb-1 hover:opacity-70 transition-opacity active:scale-95 duration-150" href="#">About</a>
+<a class="font-nav-link text-nav-link text-on-surface-variant dark:text-on-tertiary-container hover:text-primary dark:hover:text-primary-fixed transition-colors duration-300 hover:opacity-70" href="#">Contact</a>
+<a class="ml-4 font-label-caps text-label-caps uppercase bg-charcoal-deep text-white px-8 py-3 hover:bg-opacity-90 transition-all active:scale-95 duration-150" href="#">Inquire</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button aria-label="Toggle Menu" class="md:hidden text-primary p-2" id="mobileMenuBtn">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<!-- Mobile Menu Overlay (Hidden by default) -->
+<div class="fixed inset-0 bg-surface z-40 flex flex-col justify-center items-center gap-stack-md hidden opacity-0 transition-opacity duration-300" id="mobileMenu">
+<a class="font-headline-lg-mobile text-headline-lg-mobile text-primary" href="#">Portfolio</a>
+<a class="font-headline-lg-mobile text-headline-lg-mobile text-primary" href="#">Process</a>
+<a class="font-headline-lg-mobile text-headline-lg-mobile text-primary border-b border-primary pb-2" href="#">About</a>
+<a class="font-headline-lg-mobile text-headline-lg-mobile text-primary" href="#">Contact</a>
+</div>
+<!-- Main Content -->
+<main class="pt-32 pb-section-gap px-margin-page max-w-[1440px] mx-auto">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter-grid mb-section-gap items-center">
+<div class="col-span-1 md:col-span-6 order-2 md:order-1">
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg mb-stack-md text-charcoal-deep">
+                    Elevating Space Through Strategic Design.
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-stack-md max-w-xl">
+                    I believe that thoughtful design has the power to transform not just physical environments, but the way people interact, collaborate, and thrive within them.
+                </p>
+</div>
+<div class="col-span-1 md:col-span-6 order-1 md:order-2">
+<div class="aspect-[4/5] bg-warm-grey relative overflow-hidden rounded-sm group">
+<img alt="Harmony Carlberg Headshot" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105" data-alt="A professional, high-end editorial portrait of an interior design executive. The subject is a confident woman looking directly at the camera, situated in a brightly lit, modern architectural space with subtle warm-grey and stark white tones. The lighting is soft and natural, emphasizing a sophisticated, authoritative, yet approachable mood. The styling reflects minimalist luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBms1h7NG7vV4SCURE9v76TeWZkt-YPCzdvD7T3KwMfpt3FFOnuwIFGlvFxP6UMKgQ5Ou5eD-hFpE5yyAOym85jIcPmmCuxw8BZO1ygHz6IJVV1I4LBuPsmrTqL8QyFi6nxgFW4pxfVStHF8s_6nOFnJyQIIu3Ub3ZPr3602PmTXMPZtaBdwmjYpz1y7kfNal8MPIfgboqL-z1EwjI53E92QDcAXQeQTEUUW76sxn9_0WrRZN1cHHAk1T5YasgYmoAqENiZuwIXH1MG"/>
+</div>
+</div>
+</section>
+<!-- The Narrative -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter-grid mb-section-gap">
+<div class="col-span-1 md:col-span-4">
+<h2 class="font-headline-md text-headline-md text-charcoal-deep sticky top-32">
+                    My Journey
+                </h2>
+</div>
+<div class="col-span-1 md:col-span-8 space-y-element-gap">
+<div class="prose prose-lg max-w-none font-body-md text-body-md text-on-surface-variant leading-relaxed">
+<p>
+                        With over 12 years of experience in interior design and project management, my approach is rooted in a deep understanding of how spaces function on a human level. I am NCIDQ certified, a testament to my commitment to the rigorous standards of the profession.
+                    </p>
+<p>
+                        My career has been defined by a passion for talent development. I firmly believe that the best designs emerge from empowered, collaborative teams. I actively mentor emerging designers, fostering an environment where creative risk-taking is supported by strategic, structured execution.
+                    </p>
+<p>
+                        Whether orchestrating a complex corporate workspace renovation or refining the nuances of a boutique retail environment, my focus remains constant: delivering uncompromising quality through meticulous oversight and a refined aesthetic vision. I navigate the intricate balance between conceptual ambition and logistical reality, ensuring that every project not only meets but exceeds strategic objectives.
+                    </p>
+</div>
+<!-- Credentials Grid -->
+<div class="grid grid-cols-2 md:grid-cols-3 gap-stack-md pt-stack-md border-t border-outline-variant/30">
+<div>
+<span class="block font-label-caps text-label-caps text-taupe-accent uppercase mb-2">Experience</span>
+<span class="font-body-md text-body-md text-charcoal-deep">12+ Years</span>
+</div>
+<div>
+<span class="block font-label-caps text-label-caps text-taupe-accent uppercase mb-2">Certification</span>
+<span class="font-body-md text-body-md text-charcoal-deep">NCIDQ Certified</span>
+</div>
+<div>
+<span class="block font-label-caps text-label-caps text-taupe-accent uppercase mb-2">Focus</span>
+<span class="font-body-md text-body-md text-charcoal-deep">Talent Development &amp; Leadership</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Asymmetric Image Gallery to break up text -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter-grid mb-section-gap items-center">
+<div class="col-span-1 md:col-span-7">
+<div class="aspect-[16/9] bg-surface-container relative overflow-hidden group">
+<img alt="Collaborative workspace design" class="object-cover w-full h-full transition-transform duration-1000 group-hover:scale-105" data-alt="A wide architectural shot of a bright, modern interior workspace designed with minimalist luxury principles. The space features clean lines, neutral warm-grey and white palettes, and high-end materials. Natural light floods the area, highlighting collaborative seating arrangements that suggest energy, empowerment, and strategic design thinking. The mood is professional and refined." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRGREMIRSLsvM_aAbZyjy4gmFBDCIhNjBCfdiQT3Zm2MLa_4TpV1F2zXM68RwuzGYRWuKHSFeUF4tZS8OO0tFBXWMrXhYw5Fgwx-zd-RTgx8OnFcDHnlgm_vztOQAHXZf7sydjPB9BeFcrnEJv36RML7G-9fr5wWvQlom-EswcTcik7mqoX4rj_lDNzRTeOUcuUPwhuQhvmHUjwb0YT9Ft9rt8FEUOjcFqnWODkB9BInODClROYbfUKI9sRt5lnZEGnrm9_02jzON7"/>
+</div>
+</div>
+<div class="col-span-1 md:col-span-5 md:-ml-12 z-10">
+<div class="bg-white p-8 md:p-12 shadow-[0_20px_40px_-15px_rgba(0,0,0,0.05)] border border-outline-variant/10">
+<h3 class="font-headline-md text-headline-md mb-stack-sm text-charcoal-deep">Collaborative Energy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Creating environments that inspire connection and foster a sense of shared purpose among teams.
+                    </p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full px-margin-page py-section-gap grid grid-cols-1 md:grid-cols-4 gap-gutter-grid bg-surface-container-high dark:bg-tertiary-container">
+<div class="col-span-1 md:col-span-2">
+<span class="font-display-lg text-headline-md text-primary dark:text-primary-fixed block mb-4">HARMONY CARLBERG</span>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant max-w-sm">
+                Strategic interior design leadership focused on minimalist luxury and empowering collaborative teams.
+            </p>
+</div>
+<div class="col-span-1">
+<ul class="space-y-3">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-taupe-accent transition-colors" href="#">LinkedIn</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-taupe-accent transition-colors" href="#">Instagram</a></li>
+</ul>
+</div>
+<div class="col-span-1">
+<ul class="space-y-3">
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-taupe-accent transition-colors" href="#">Terms</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant hover:text-taupe-accent transition-colors" href="#">Privacy</a></li>
+</ul>
+</div>
+<div class="col-span-1 md:col-span-4 pt-8 border-t border-outline-variant/20 mt-8">
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-on-tertiary-fixed-variant">
+                © 2024 Harmony Carlberg. All Rights Reserved.
+            </p>
+</div>
+</footer>
+<script>
+        // Simple mobile menu toggle
+        const btn = document.getElementById('mobileMenuBtn');
+        const menu = document.getElementById('mobileMenu');
+        let isMenuOpen = false;
+
+        btn.addEventListener('click', () => {
+            isMenuOpen = !isMenuOpen;
+            if (isMenuOpen) {
+                menu.classList.remove('hidden');
+                // small delay to allow display:block to apply before changing opacity for transition
+                setTimeout(() => {
+                    menu.classList.remove('opacity-0');
+                    menu.classList.add('opacity-100');
+                }, 10);
+            } else {
+                menu.classList.remove('opacity-100');
+                menu.classList.add('opacity-0');
+                setTimeout(() => {
+                    menu.classList.add('hidden');
+                }, 300); // match duration
+            }
+        });
+
+        // Simple nav background on scroll
+        const nav = document.getElementById('topNav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+                nav.classList.replace('bg-surface/90', 'bg-surface/100');
+            } else {
+                nav.classList.remove('shadow-sm');
+                nav.classList.replace('bg-surface/100', 'bg-surface/90');
+            }
+        });
+    </script>
+</body></html>

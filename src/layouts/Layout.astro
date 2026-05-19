@@ -1,23 +1,72 @@
 ---
 import "../styles/global.css";
+import Analytics from "@vercel/analytics/astro";
+import SpeedInsights from "@vercel/speed-insights/astro";
+import Footer from "../components/Footer.astro";
+import Navigation from "../components/Navigation.astro";
+import Schema from "../components/Schema.astro";
+import type { Person, WithContext } from "schema-dts";
 
 interface Props {
   title: string;
+  description?: string;
+  hideNav?: boolean;
+  hideFooter?: boolean;
+  schema?: WithContext<Person>;
 }
 
-const { title } = Astro.props;
+const {
+  title,
+  description = "Strategic Commercial Design for Evolving Workspaces.",
+  hideNav = false,
+  hideFooter = false,
+  schema,
+} = Astro.props;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 	<head>
 		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="generator" content={Astro.generator} />
-		<title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="canonical" href={new URL(Astro.url.pathname, "https://www.harmonycarlberg.com")} />
+    
+    {schema && <Schema data={schema} />}
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={Astro.url} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={new URL("/og-image.jpg", "https://www.harmonycarlberg.com")} />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content={Astro.url} />
+    <meta property="twitter:title" content={title} />
+    <meta property="twitter:description" content={description} />
+    <meta property="twitter:image" content={new URL("/og-image.jpg", "https://www.harmonycarlberg.com")} />
+
+    <title>{title}</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <SpeedInsights />
 	</head>
-	<body class="bg-background text-foreground antialiased min-h-screen">
+	<body class="bg-background text-on-background antialiased selection:bg-taupe-accent selection:text-white" id="top">
+    <a href="#main-content" class="skip-link">
+      Skip to content
+    </a>
+    {!hideNav && <Navigation />}
 		<slot />
+    {!hideFooter && <Footer />}
+    <Analytics />
 	</body>
 </html>

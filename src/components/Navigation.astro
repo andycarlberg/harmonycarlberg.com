@@ -1,0 +1,140 @@
+---
+import { Icon } from "astro-icon/components";
+---
+
+<header 
+  class="fixed top-0 w-full z-50 transition-all duration-300 border-b border-taupe-accent/0" 
+  id="main-header"
+>
+  <div class="flex justify-between items-center w-full px-margin-page py-6 max-w-[1440px] mx-auto">
+    <a 
+      aria-label="Harmony Carlberg Home" 
+      class="font-display text-2xl md:text-3xl font-semibold text-primary hover:opacity-70 transition-opacity" 
+      href="/"
+    >
+      HARMONY CARLBERG
+    </a>
+
+    <nav aria-label="Main Navigation" class="hidden md:flex gap-element-gap items-center">
+      <a class="nav-link" href="/portfolio">Portfolio</a>
+      <a class="nav-link" href="/about">About</a>
+      <a 
+        aria-label="Connect with Harmony" 
+        class="label-caps bg-primary text-white px-8 py-3 hover:bg-opacity-90 transition-colors ml-4 focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:outline-none" 
+        href="/contact"
+      >
+        Connect
+      </a>
+    </nav>
+
+    <button 
+      id="mobile-menu-toggle"
+      aria-expanded="false" 
+      aria-label="Open menu" 
+      class="md:hidden text-primary p-2 focus:outline-none focus:ring-2 focus:ring-primary"
+    >
+      <Icon name="lucide:menu" class="w-6 h-6" />
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu Overlay -->
+<div 
+  id="mobile-menu" 
+  class="fixed inset-0 bg-surface z-[100] flex flex-col hidden opacity-0 transition-opacity duration-300 md:hidden"
+>
+  {/* Top Bar */}
+  <div class="flex justify-between items-center w-full px-margin-page py-6">
+    <span class="font-display text-2xl font-semibold text-primary">HARMONY CARLBERG</span>
+    <button 
+      id="mobile-menu-close" 
+      aria-label="Close menu"
+      class="text-primary p-2 focus:outline-none focus:ring-2 focus:ring-primary"
+    >
+      <Icon name="lucide:x" class="w-8 h-8" />
+    </button>
+  </div>
+
+  {/* Links */}
+  <nav aria-label="Mobile Navigation" class="flex-grow flex flex-col justify-center items-center gap-10">
+    <a class="font-display text-5xl text-primary hover:text-taupe-accent transition-colors" href="/portfolio">Portfolio</a>
+    <a class="font-display text-5xl text-primary hover:text-taupe-accent transition-colors" href="/about">About</a>
+  </nav>
+
+  {/* Footer Action */}
+  <div class="px-margin-page pb-16 flex justify-center">
+    <a 
+      class="label-caps bg-primary text-white px-12 py-5 hover:bg-opacity-90 transition-all w-full text-center active:scale-95 shadow-lg" 
+      href="/contact"
+    >
+      Connect
+    </a>
+  </div>
+</div>
+
+<script>
+  function initNavigation() {
+    const header = document.getElementById('main-header');
+    const toggle = document.getElementById('mobile-menu-toggle');
+    const close = document.getElementById('mobile-menu-close');
+    const menu = document.getElementById('mobile-menu');
+
+    if (!header || !toggle || !close || !menu) return;
+
+    // Scroll handler
+    window.addEventListener('scroll', () => {
+      const isScrolled = window.scrollY > 50;
+      header.classList.toggle('bg-warm-grey/95', isScrolled);
+      header.classList.toggle('backdrop-blur-sm', isScrolled);
+      header.classList.toggle('border-b', isScrolled);
+      header.classList.toggle('border-outline-variant/30', isScrolled);
+    }, { passive: true });
+
+    function openMenu() {
+      toggle?.setAttribute('aria-expanded', 'true');
+      menu?.classList.remove('hidden');
+      // Force repaint
+      menu?.offsetHeight;
+      menu?.classList.remove('opacity-0');
+      menu?.classList.add('opacity-100');
+      close?.focus();
+    }
+
+    function closeMenu() {
+      toggle?.setAttribute('aria-expanded', 'false');
+      menu?.classList.remove('opacity-100');
+      menu?.classList.add('opacity-0');
+      setTimeout(() => {
+        menu?.classList.add('hidden');
+        toggle?.focus();
+      }, 300);
+    }
+
+    toggle.addEventListener('click', openMenu);
+    close.addEventListener('click', closeMenu);
+
+    // Keyboard shortcuts
+    menu.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeMenu();
+      
+      if (e.key === 'Tab') {
+        const focusable = menu.querySelectorAll('a, button');
+        const first = focusable[0] as HTMLElement;
+        const last = focusable[focusable.length - 1] as HTMLElement;
+
+        if (e.shiftKey && document.activeElement === first) {
+          last.focus();
+          e.preventDefault();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          first.focus();
+          e.preventDefault();
+        }
+      }
+    });
+  }
+
+  // Initial call
+  initNavigation();
+  // Astro-specific: Handle view transitions if enabled
+  document.addEventListener('astro:after-swap', initNavigation);
+</script>

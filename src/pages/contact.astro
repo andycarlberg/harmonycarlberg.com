@@ -1,0 +1,167 @@
+---
+import { Icon } from "astro-icon/components";
+import { Image } from "astro:assets";
+import contactPortrait from "../assets/contact-portrait.jpg";
+import Layout from "../layouts/Layout.astro";
+
+const title = "Contact - Harmony Carlberg";
+const description =
+  "Connect with Harmony Carlberg to discuss design philosophy, mentorship, or potential collaborations.";
+---
+
+<Layout title={title} description={description}>
+  <main class="pt-32 pb-section-gap px-margin-page max-w-[1440px] mx-auto" id="main-content">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-grid items-stretch">
+      {/* Left Column: Narrative & Image */}
+      <div class="md:col-span-5 flex flex-col h-full">
+        <div class="flex-initial mb-12">
+          <h1 class="font-display text-[3.5rem] md:text-8xl text-primary mb-stack-md leading-none">Let's Connect</h1>
+          <p class="font-sans text-xl text-on-surface-variant max-w-sm">
+            Strategic design begins with a conversation. Reach out to discuss design philosophy, mentorship, or potential collaborations.
+          </p>
+        </div>
+        
+        <div class="flex-grow relative overflow-hidden border border-outline-variant/20 shadow-md bg-surface-variant">
+          <Image 
+            src={contactPortrait} 
+            alt="Harmony Carlberg Portrait" 
+            widths={[400, 800, 1200]}
+            sizes="(max-width: 768px) 100vw, 450px"
+            loading="eager"
+            class="absolute inset-0 w-full h-full object-cover object-center grayscale-[30%] hover:grayscale-0 transition-all duration-1000 ease-out"
+          />
+        </div>
+      </div>
+      
+      {/* Right Column: Network & Form */}
+      <div class="md:col-span-6 md:col-start-7 flex flex-col gap-gutter-grid">
+        <div class="bg-warm-grey p-8 md:p-10 border border-outline-variant/10 shadow-sm flex-initial">
+          <h2 class="label-caps text-taupe-accent mb-6 uppercase tracking-[0.2em]">Executive Network</h2>
+          <div class="flex flex-col md:flex-row justify-between items-baseline gap-4">
+            <p class="font-display text-3xl md:text-4xl text-primary">LinkedIn</p>
+            <a href="https://linkedin.com/in/harmony-carlberg" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 label-caps bg-charcoal-deep text-white px-6 py-3 hover:bg-opacity-90 transition-all active:scale-95 text-xs">
+              Connect <Icon name="lucide:external-link" class="w-3.5 h-3.5" />
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-surface p-8 md:p-12 border border-outline-variant/10 shadow-sm" id="connect">
+          <div>
+            <header class="mb-12 border-b border-outline-variant/30 pb-8">
+              <h2 class="label-caps text-taupe-accent mb-2 uppercase tracking-[0.2em]">Inquiry</h2>
+              <p class="font-display text-4xl text-primary">Direct Correspondence</p>
+            </header>
+
+            <form id="contact-form" class="space-y-8">
+              {/* Honeypot field */}
+              <div class="hidden">
+                <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+              </div>
+
+              <div class="space-y-2">
+                <label for="name" class="label-caps text-taupe-text">Full Name</label>
+                <input 
+                  type="text" 
+                  id="name" 
+                  name="name" 
+                  required 
+                  class="w-full bg-transparent border-b border-outline-variant py-2 focus:outline-none focus:border-primary transition-colors font-sans text-base"
+                  placeholder="Your Name"
+                />
+              </div>
+
+              <div class="space-y-2">
+                <label for="email" class="label-caps text-taupe-accent">Email Address</label>
+                <input 
+                  type="email" 
+                  id="email" 
+                  name="email" 
+                  required 
+                  class="w-full bg-transparent border-b border-outline-variant py-2 focus:outline-none focus:border-primary transition-colors font-sans text-base"
+                  placeholder="email@example.com"
+                />
+              </div>
+
+              <div class="space-y-2">
+                <label for="message" class="label-caps text-taupe-accent">Message</label>
+                <textarea 
+                  id="message" 
+                  name="message" 
+                  rows="6" 
+                  required 
+                  class="w-full bg-transparent border-b border-outline-variant py-2 focus:outline-none focus:border-primary transition-colors font-sans text-base"
+                  placeholder="Share your thoughts or questions..."
+                ></textarea>
+              </div>
+
+              <div id="form-feedback" aria-live="polite" role="status" class="hidden font-sans text-base p-4 bg-surface-container-low border border-outline-variant/20">
+              </div>
+
+              <button 
+                id="submit-btn"
+                type="submit" 
+                class="w-full bg-charcoal-deep text-white label-caps py-4 hover:bg-opacity-90 transition-all active:scale-[0.98] mt-8 disabled:opacity-50 disabled:cursor-not-allowed"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const form = document.getElementById('contact-form') as HTMLFormElement;
+    const feedback = document.getElementById('form-feedback');
+    const submitBtn = document.getElementById('submit-btn') as HTMLButtonElement;
+
+    async function handleContactSubmit(event: SubmitEvent) {
+      event.preventDefault();
+      
+      if (!form || !submitBtn) return;
+      
+      // Reset state
+      if (feedback) {
+        feedback.classList.add('hidden');
+        feedback.textContent = '';
+        feedback.className = 'hidden font-sans text-base p-4 bg-surface-container-low border border-outline-variant/20'; // reset classes completely
+      }
+      
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending...';
+
+      try {
+        const formData = new FormData(form);
+        const response = await fetch('/api/contact', {
+          method: 'POST',
+          body: formData
+        });
+
+        const result = await response.json();
+
+        if (!response.ok) {
+          throw new Error(result.message || 'Something went wrong. Please try again.');
+        }
+
+        form.reset();
+        if (feedback) {
+          feedback.classList.remove('hidden');
+          feedback.classList.add('text-secondary');
+          feedback.textContent = result.message || 'Thank you! Your message has been sent.';
+        }
+      } catch (error: unknown) {
+        if (feedback) {
+          feedback.classList.remove('hidden');
+          feedback.classList.add('text-red-600');
+          feedback.textContent = error instanceof Error ? error.message : 'An unexpected error occurred.';
+        }
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Send Message';
+      }
+    }
+
+    form?.addEventListener('submit', handleContactSubmit);
+  </script>
+</Layout>
