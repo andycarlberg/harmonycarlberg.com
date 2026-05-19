@@ -3,13 +3,23 @@ import seventhImg from "../assets/7th.jpg";
 import seventhElectricalImg from "../assets/7th_electrical.jpg";
 import eighthElecImg from "../assets/8th_elec.jpg";
 import eighthFurnImg from "../assets/8th_furn.jpg";
+import cafeInstall1 from "../assets/all-day-cafe/install_1.jpg";
+import cafeInstall2 from "../assets/all-day-cafe/install_2.jpg";
+import corpInstall1 from "../assets/corp-workspace/install_1.jpg";
+import corpInstall2 from "../assets/corp-workspace/install_2.jpg";
+import edspacesInstall1 from "../assets/edspaces/install_1.jpg";
+import edspacesInstall2 from "../assets/edspaces/install_2.jpg";
 import elecDiagramImg from "../assets/elec_diagram.jpg";
 import elecDiagramBImg from "../assets/elec_diagram_b.jpg";
 import elevationsImg from "../assets/elevations.jpg";
+import k12Install1 from "../assets/k12/install_1.jpg";
+import k12Install2 from "../assets/k12/install_2.jpg";
 import makerspaceImg from "../assets/makerspace.jpg";
 import prelimFpImg from "../assets/prelim_fp.jpg";
 import refinedImg from "../assets/refined.jpg";
 import researchImg from "../assets/research.jpg";
+import techInstall1 from "../assets/tech-hq/install_1.jpg";
+import techInstall2 from "../assets/tech-hq/install_2.jpg";
 import typAImg from "../assets/typ_a.jpg";
 import typAElecImg from "../assets/typ_a_elec.jpg";
 import typBImg from "../assets/typ_b.jpg";
@@ -32,6 +42,7 @@ export interface SectionVisuals {
 
 export interface ProjectData {
   title: string;
+  installPhotos?: { src: ImageMetadata; alt: string }[];
   externalLink?: {
     url: string;
     text: string;
@@ -70,9 +81,12 @@ export const projects: ProjectData[] = [
       author: "VP of Design",
       text: "This looks like an architecture renovation, not just furniture. The color palette is so aesthetically pleasing, and the natural light access makes it much brighter in here.",
     },
+    installPhotos: [
+      { src: corpInstall1, alt: "Pinwheel workstation installation" },
+      { src: corpInstall2, alt: "Bench workstation installation" },
+    ],
     visuals: [
       {
-        title: "Install Photos",
         blocks: [
           {
             items: [
@@ -106,9 +120,12 @@ export const projects: ProjectData[] = [
       "Leadership: Develop workbook standard for campus projects and presentation format for leadership review and sign-off. Lead presenter at Schematic Design, and Design Development phases.",
       "Final review of installation drawings and BOM order.",
     ],
+    installPhotos: [
+      { src: cafeInstall1, alt: "Cafe seating installation" },
+      { src: cafeInstall2, alt: "Lounge seating installation" },
+    ],
     visuals: [
       {
-        title: "Install Photos",
         blocks: [
           {
             items: [
@@ -146,6 +163,10 @@ export const projects: ProjectData[] = [
     credits: [
       "Final 3D rendering and hosting by Kisp",
       "Architecture inspired by Hamilton Elementary School (LEGAT ARCHITECTS)",
+    ],
+    installPhotos: [
+      { src: k12Install1, alt: "K-12 Knowledge Center installation" },
+      { src: k12Install2, alt: "K-12 High Impact Common area installation" },
     ],
     visuals: [
       {
@@ -234,6 +255,10 @@ export const projects: ProjectData[] = [
       "Design: concept collaboration, finish application, technical specifications, renderings, install drawings.",
       "Leadership: cross-functional team coordination, timeline management, installation coordination.",
     ],
+    installPhotos: [
+      { src: edspacesInstall1, alt: "EdSpaces trade show booth installation" },
+      { src: edspacesInstall2, alt: "EdSpaces booth aerial view" },
+    ],
     visuals: [
       {
         title: "Install Drawings",
@@ -273,6 +298,13 @@ export const projects: ProjectData[] = [
       author: "Dealer",
       text: "Harmony with HON Design – we have had too many revisions to count with this project. Her patience and understanding is appreciated more than words can ever communicate.",
     },
+    installPhotos: [
+      {
+        src: techInstall1,
+        alt: "Financial Tech HQ typical workstation installation",
+      },
+      { src: techInstall2, alt: "Financial Tech HQ office installation view" },
+    ],
     visuals: [
       {
         title: "Technical Drawings",

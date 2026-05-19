@@ -1,0 +1,116 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import { Icon } from "astro-icon/components";
+
+interface Props {
+  images: { src: ImageMetadata; alt: string }[];
+  id: string;
+}
+
+const { images, id } = Astro.props;
+---
+
+<div class="relative w-full group overflow-hidden" data-carousel={id}>
+  <div class="flex transition-transform duration-500 ease-in-out w-full" data-carousel-track>
+    {images.map((img, index) => (
+      <div class="min-w-full flex-shrink-0" data-carousel-slide={index}>
+        <Image
+          src={img.src}
+          alt={img.alt}
+          widths={[400, 800, 1200, 2500]}
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 66vw, 1200px"
+          class="w-full h-auto object-contain max-h-[70vh] bg-gray-50"
+        />
+      </div>
+    ))}
+  </div>
+
+  {images.length > 1 && (
+    <>
+      <button
+        class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 p-2 rounded-full shadow-md opacity-0 group-hover:opacity-100 transition-opacity focus:opacity-100 focus:outline-none focus:ring-2 focus:ring-primary z-10"
+        aria-label="Previous image"
+        data-carousel-prev
+      >
+        <Icon name="lucide:arrow-left" class="w-5 h-5" />
+      </button>
+      <button
+        class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/80 hover:bg-white text-gray-800 p-2 rounded-full shadow-md opacity-0 group-hover:opacity-100 transition-opacity focus:opacity-100 focus:outline-none focus:ring-2 focus:ring-primary z-10"
+        aria-label="Next image"
+        data-carousel-next
+      >
+        <Icon name="lucide:arrow-right" class="w-5 h-5" />
+      </button>
+      <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex space-x-2 z-10">
+        {images.map((_, index) => (
+          <button
+            class={`w-2 h-2 rounded-full bg-white/50 hover:bg-white transition-colors focus:outline-none focus:ring-2 focus:ring-primary ${index === 0 ? 'bg-white' : ''}`}
+            aria-label={`Go to slide ${index + 1}`}
+            data-carousel-dot={index}
+          ></button>
+        ))}
+      </div>
+    </>
+  )}
+</div>
+
+<script>
+  function setupCarousels() {
+    const carousels = document.querySelectorAll('[data-carousel]');
+
+    carousels.forEach(carousel => {
+      const track = carousel.querySelector('[data-carousel-track]') as HTMLElement;
+      const prevBtn = carousel.querySelector('[data-carousel-prev]');
+      const nextBtn = carousel.querySelector('[data-carousel-next]');
+      const dots = carousel.querySelectorAll('[data-carousel-dot]');
+      const slides = carousel.querySelectorAll('[data-carousel-slide]');
+
+      if (!track || slides.length <= 1) return;
+
+      let currentIndex = 0;
+      const totalSlides = slides.length;
+
+      function updateCarousel() {
+        track.style.transform = `translateX(-${currentIndex * 100}%)`;
+
+        dots.forEach((dot, index) => {
+          if (index === currentIndex) {
+            dot.classList.add('bg-white');
+            dot.classList.remove('bg-white/50');
+          } else {
+            dot.classList.remove('bg-white');
+            dot.classList.add('bg-white/50');
+          }
+        });
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+          currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+          updateCarousel();
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          currentIndex = (currentIndex + 1) % totalSlides;
+          updateCarousel();
+        });
+      }
+
+      dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+          currentIndex = index;
+          updateCarousel();
+        });
+      });
+    });
+  }
+
+  // Setup on initial load
+  setupCarousels();
+
+  // Setup on Astro view transitions
+  document.addEventListener('astro:page-load', setupCarousels);
+</script>
