@@ -1,23 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: var(--slate-50);
-  --color-foreground: var(--slate-950);
+  --color-background: #f4f0ec;
+  --color-foreground: #3a332d;
 
-  --color-card: var(--slate-50);
-  --color-card-foreground: var(--slate-950);
+  --color-card: #f4f0ec;
+  --color-card-foreground: #3a332d;
 
-  --color-popover: var(--slate-50);
-  --color-popover-foreground: var(--slate-950);
+  --color-popover: #f4f0ec;
+  --color-popover-foreground: #3a332d;
 
-  --color-primary: var(--slate-900);
+  --color-primary: #736257;
   --color-primary-foreground: var(--slate-50);
 
-  --color-secondary: var(--slate-100);
-  --color-secondary-foreground: var(--slate-900);
+  --color-secondary: #e6e2de;
+  --color-secondary-foreground: #3a332d;
 
-  --color-muted: var(--slate-100);
-  --color-muted-foreground: var(--slate-500);
+  --color-muted: #e6e2de;
+  --color-muted-foreground: #8c8279;
 
   --color-accent: var(--slate-100);
   --color-accent-foreground: var(--slate-900);
@@ -32,7 +32,7 @@
   --font-sans:
     "Inter", ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji",
     "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  --font-heading: "Inter", sans-serif;
+  --font-heading: "Lora", serif;
 }
 
 @layer base {
@@ -60,8 +60,8 @@
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    --background: 30 15% 15%;
+    --foreground: 30 20% 90%;
     --card: 222.2 84% 4.9%;
     --card-foreground: 210 40% 98%;
     --popover: 222.2 84% 4.9%;
@@ -82,7 +82,9 @@
   }
 
   body {
-    @apply font-sans text-[#1a1a1a] dark:text-[#f8f8f8];
+    @apply font-sans;
+    background-color: #f4f0ec;
+    color: #3a332d;
     letter-spacing: 0.02em;
   }
   h1,
