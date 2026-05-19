@@ -5,21 +5,31 @@ import eighthElecImg from "../assets/8th_elec.jpg";
 import eighthFurnImg from "../assets/8th_furn.jpg";
 import cafeInstall1 from "../assets/all-day-cafe/install_1.jpg";
 import cafeInstall2 from "../assets/all-day-cafe/install_2.jpg";
+import cafeInstall3 from "../assets/all-day-cafe/install_3.jpg";
+import cafeInstall4 from "../assets/all-day-cafe/install_4.jpg";
 import corpInstall1 from "../assets/corp-workspace/install_1.jpg";
 import corpInstall2 from "../assets/corp-workspace/install_2.jpg";
+import corpInstall3 from "../assets/corp-workspace/install_3.jpg";
+import corpInstall4 from "../assets/corp-workspace/install_4.jpg";
 import edspacesInstall1 from "../assets/edspaces/install_1.jpg";
 import edspacesInstall2 from "../assets/edspaces/install_2.jpg";
+import edspacesInstall3 from "../assets/edspaces/install_3.jpg";
+import edspacesInstall4 from "../assets/edspaces/install_4.jpg";
 import elecDiagramImg from "../assets/elec_diagram.jpg";
 import elecDiagramBImg from "../assets/elec_diagram_b.jpg";
 import elevationsImg from "../assets/elevations.jpg";
 import k12Install1 from "../assets/k12/install_1.jpg";
 import k12Install2 from "../assets/k12/install_2.jpg";
+import k12Install3 from "../assets/k12/install_3.jpg";
+import k12Install4 from "../assets/k12/install_4.jpg";
+import k12Install5 from "../assets/k12/install_5.jpg";
 import makerspaceImg from "../assets/makerspace.jpg";
 import prelimFpImg from "../assets/prelim_fp.jpg";
 import refinedImg from "../assets/refined.jpg";
 import researchImg from "../assets/research.jpg";
 import techInstall1 from "../assets/tech-hq/install_1.jpg";
 import techInstall2 from "../assets/tech-hq/install_2.jpg";
+
 import typAImg from "../assets/typ_a.jpg";
 import typAElecImg from "../assets/typ_a_elec.jpg";
 import typBImg from "../assets/typ_b.jpg";
@@ -84,6 +94,8 @@ export const projects: ProjectData[] = [
     installPhotos: [
       { src: corpInstall1, alt: "Pinwheel workstation installation" },
       { src: corpInstall2, alt: "Bench workstation installation" },
+      { src: corpInstall3, alt: "Workstation privacy shroud installation" },
+      { src: corpInstall4, alt: "Additional workstation installation view" },
     ],
     visuals: [
       {
@@ -123,6 +135,8 @@ export const projects: ProjectData[] = [
     installPhotos: [
       { src: cafeInstall1, alt: "Cafe seating installation" },
       { src: cafeInstall2, alt: "Lounge seating installation" },
+      { src: cafeInstall3, alt: "Cafe window seating view" },
+      { src: cafeInstall4, alt: "Cafe exterior view" },
     ],
     visuals: [
       {
@@ -167,6 +181,9 @@ export const projects: ProjectData[] = [
     installPhotos: [
       { src: k12Install1, alt: "K-12 Knowledge Center installation" },
       { src: k12Install2, alt: "K-12 High Impact Common area installation" },
+      { src: k12Install3, alt: "K-12 Elementary classroom installation" },
+      { src: k12Install4, alt: "K-12 Makerspace installation" },
+      { src: k12Install5, alt: "K-12 Breakout area installation" },
     ],
     visuals: [
       {
@@ -258,6 +275,8 @@ export const projects: ProjectData[] = [
     installPhotos: [
       { src: edspacesInstall1, alt: "EdSpaces trade show booth installation" },
       { src: edspacesInstall2, alt: "EdSpaces booth aerial view" },
+      { src: edspacesInstall3, alt: "EdSpaces signage and branding" },
+      { src: edspacesInstall4, alt: "EdSpaces furniture installation" },
     ],
     visuals: [
       {
