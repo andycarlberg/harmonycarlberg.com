@@ -69,7 +69,7 @@ export default defineConfig({
           "x",
           "zap",
         ],
-        "simple-icons": ["*"],
+        "simple-icons": ["bluesky", "github", "linkedin", "mastodon"],
       },
     }),
   ],

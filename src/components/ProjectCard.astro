@@ -1,6 +1,6 @@
 ---
-import { Icon } from "astro-icon/components";
 import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
 
 interface Props {
   title: string;
@@ -24,7 +24,9 @@ const {
 
 const isRight = align === "right";
 const containerClass = isRight ? "text-right" : "text-left";
-const headerClass = isRight ? "flex-row-reverse justify-between" : "justify-between";
+const headerClass = isRight
+  ? "flex-row-reverse justify-between"
+  : "justify-between";
 const footerClass = isRight ? "justify-end" : "justify-start";
 ---
 

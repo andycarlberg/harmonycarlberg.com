@@ -83,6 +83,7 @@
 
   /* Sharp Corners Rule */
   * {
+    /* biome-ignore lint/complexity/noImportantStyles: Required by design system sharp corners rule */
     border-radius: 0 !important;
   }
 }

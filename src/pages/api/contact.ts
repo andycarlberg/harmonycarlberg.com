@@ -4,7 +4,7 @@ import {
   MAILJET_SECRET_KEY,
   TO_EMAIL,
 } from "astro:env/server";
-import type { APIRoute } from "astro";
+import type { APIContext } from "astro";
 
 // Ensure this runs on the server (Vercel Function)
 export const prerender = false;
@@ -14,19 +14,19 @@ const AUTH_HEADER = Buffer.from(
   `${MAILJET_API_KEY}:${MAILJET_SECRET_KEY}`,
 ).toString("base64");
 
-export const POST: APIRoute = async ({ request }) => {
+export async function POST({ request }: APIContext): Promise<Response> {
   try {
     const data = await request.formData();
-    const name = data.get("name") as string;
-    const email = data.get("email") as string;
-    const message = data.get("message") as string;
+    const name = data.get("name")?.toString();
+    const email = data.get("email")?.toString();
+    const message = data.get("message")?.toString();
 
-    // Catch simple bots with the honeypot field
-    if (data.get("_gotcha")) {
+    // Catch automated bots with honeypot fields
+    if (data.get("website") || data.get("_gotcha")) {
       return new Response(null, { status: 403 });
     }
 
-    // Simple Validation
+    // Validation
     if (!name || !email || !message) {
       return new Response(
         JSON.stringify({
@@ -84,27 +84,36 @@ export const POST: APIRoute = async ({ request }) => {
         JSON.stringify({ message: "Message sent successfully!" }),
         { status: 200 },
       );
-    } else {
-      const errorData = await response.json();
-      console.error(
-        "--- MAILJET API ERROR ---",
-        JSON.stringify(errorData, null, 2),
-      );
-
-      return new Response(
-        JSON.stringify({
-          message: "Failed to send message. Please try again later.",
-        }),
-        { status: 500 },
-      );
     }
+
+    const errorData = await response.json();
+
+    // Log the full JSON object using JSON.stringify with spacing (null, 2)
+    // This forces Vercel logs to expand the nested arrays for debugging.
+    console.error(
+      "--- MAILJET API ERROR (Details Below) ---",
+      JSON.stringify(errorData, null, 2),
+    );
+
+    // Extract the first error message to return to the client, if available
+    const clientErrorMessage =
+      errorData.Messages?.[0]?.Errors?.[0]?.ErrorMessage ||
+      "Failed to send message due to a backend configuration error.";
+
+    return new Response(
+      JSON.stringify({
+        message: "Failed to send message. Please try again later.",
+        details: clientErrorMessage,
+      }),
+      { status: 500 },
+    );
   } catch (error) {
     console.error("Serverless Function Error:", error);
     return new Response(
       JSON.stringify({
-        message: "An unexpected error occurred. Please try again later.",
+        message: "An unexpected error occurred in the serverless function.",
       }),
       { status: 500 },
     );
   }
-};
+}

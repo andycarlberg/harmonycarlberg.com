@@ -1,6 +1,7 @@
 ---
-import { Icon } from "astro-icon/components";
 import { Image } from "astro:assets";
+import { Icon } from "astro-icon/components";
+import type { Person, WithContext } from "schema-dts";
 // Assets
 import heroImage from "../assets/hero.jpg";
 import cafeImage from "../assets/projects/all-day-cafe.jpg";
@@ -10,7 +11,6 @@ import financialImage from "../assets/projects/financial-tech-hq/render-a1.jpg";
 import k12Image from "../assets/projects/k12-virtual-school.jpg";
 import ProjectCard from "../components/ProjectCard.astro";
 import Layout from "../layouts/Layout.astro";
-import type { Person, WithContext } from "schema-dts";
 
 const title = "Harmony Carlberg | Strategic Commercial Design";
 const description =

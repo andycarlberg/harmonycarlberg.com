@@ -18,6 +18,10 @@
     "@vercel/speed-insights",
     "katex",
     "typescript",
-    "typescript-language-server"
+    "typescript-language-server",
+    "focus-trap",
+    "schema-dts",
+    "@astrojs/rss",
+    "reading-time"
   ]
 }

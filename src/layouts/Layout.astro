@@ -2,10 +2,10 @@
 import "../styles/global.css";
 import Analytics from "@vercel/analytics/astro";
 import SpeedInsights from "@vercel/speed-insights/astro";
+import type { Person, WithContext } from "schema-dts";
 import Footer from "../components/Footer.astro";
 import Navigation from "../components/Navigation.astro";
 import Schema from "../components/Schema.astro";
-import type { Person, WithContext } from "schema-dts";
 
 interface Props {
   title: string;
