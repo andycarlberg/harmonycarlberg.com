@@ -37,19 +37,19 @@
     ]
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.1",
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
-    "@iconify-json/lucide": "^1.2.147",
-    "@iconify-json/simple-icons": "^1.2.100",
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "@iconify-json/lucide": "^1.2.165",
+    "@iconify-json/simple-icons": "^1.2.106",
     "@vercel/analytics": "^2.0.1",
-    "@vercel/speed-insights": "^2.0.0",
-    "astro": "^7.4.2",
+    "@vercel/speed-insights": "^2.1.1",
+    "astro": "^7.4.14",
     "astro-icon": "^1.2.0",
-    "focus-trap": "^8.2.3",
+    "focus-trap": "^8.2.6",
     "reading-time": "^1.5.0",
     "schema-dts": "^2.1.0",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@astrojs/language-server": "^2.17.3",
